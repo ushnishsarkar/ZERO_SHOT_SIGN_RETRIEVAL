@@ -13,6 +13,9 @@ external/
 FDMSE-ISL300/
 # training outputs other than the result files
 runs/**/*.pt
+runs/**/*.download
+runs/**/*.parts
+runs/**/*.part[0-9]*
 runs/**/eval*/
 runs/**/log.txt
 runs/*.log

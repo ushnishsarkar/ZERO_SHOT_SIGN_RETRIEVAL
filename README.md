@@ -47,7 +47,8 @@ configurations are in `analysis/tables_compact.json` and `runs/`.
 | `data/include_signer_split/` | signer IDs for INCLUDE |
 | `data/preprocessing.json` | landmark extraction and preprocessing settings |
 | `data/checkpoints.csv` | every training run with its configuration, seed, selected epoch and checkpoint SHA-256 |
-| `runs/<run>/` | configuration, training history and results of every run (no checkpoints) |
+| `data/release_assets.csv` | the checkpoint files of the GitHub release (`checkpoints-v1`) and their SHA-256 |
+| `runs/<run>/` | configuration, training history and results of every run; checkpoints are downloaded into it |
 
 ## Installation
 
@@ -149,6 +150,7 @@ selected checkpoint.
 ### 4. Evaluation
 
 ```bash
+python scripts/download_checkpoints.py --runs S-G_u0_s0   # or train it (step 3)
 python evaluate.py --run runs/S-G_u0_s0              # all targets and protocols -> runs/S-G_u0_s0/results_v2.json
 ```
 
@@ -231,8 +233,21 @@ repository.
 
 ### Checkpoints
 
-The trained checkpoints are not in this repository. `data/checkpoints.csv` lists the SHA-256 of every selected
-checkpoint, so that released checkpoints can be verified.
+The selected checkpoint of every run is attached to the GitHub release **`checkpoints-v1`** of this repository (one
+file per run, about 14 MB each, 7.3 GB for all encoders; the three SignCLIP checkpoints are 2.6 GB each and split
+into parts). Download them with
+
+```bash
+python scripts/download_checkpoints.py --runs S-G_u0_s0 S-G_u0_s1 S-G_u0_s2     # named runs
+python scripts/download_checkpoints.py --match "^H-G_u0_Linfonce_X_s"           # a regular expression
+python scripts/download_checkpoints.py --all                                    # all 504 runs, about 15 GB
+```
+
+Each file is saved as `runs/<run>/best.pt`, where `evaluate.py` and the analysis scripts look for it, and checked
+against the SHA-256 in `data/checkpoints.csv`. SignCLIP checkpoints are reassembled to
+`runs/SignCLIP_noface_s<seed>/checkpoint_best.pt`; copy them to the `eval.save_path` of the SignCLIP recipe to embed
+with them. A checkpoint holds `model` (state dict), `config` (the training options), `epoch` and `val`; the model is
+rebuilt from `config` as in `evaluate.py`.
 
 ## Tests
 
