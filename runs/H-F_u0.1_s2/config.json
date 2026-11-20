@@ -1,0 +1,23 @@
+{
+ "arm": "H-F",
+ "seed": 2,
+ "epochs": 40,
+ "steps": 300,
+ "P": 32,
+ "K": 4,
+ "lr": 0.0003,
+ "wd": 0.05,
+ "warmup": 1000,
+ "unif": 0.1,
+ "margin": 0.0,
+ "alpha": 0.7,
+ "loss": "supcon",
+ "dim": 128,
+ "proxy_lr_mult": 10.0,
+ "init_c": 1.0,
+ "workers": 8,
+ "trials": 100,
+ "out": null,
+ "resume": true,
+ "smoke": false
+}

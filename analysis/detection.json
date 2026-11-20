@@ -1,0 +1,51 @@
+{
+ "asl": {
+  "frames_body": 99.99056340902,
+  "frames_left": 56.28898683024909,
+  "frames_right": 70.5121006881474,
+  "clips_no_left": 20.51703257832828,
+  "clips_no_right": 7.398170241849423
+ },
+ "autsl": {
+  "frames_body": 99.94965005886965,
+  "frames_left": 86.20140428426474,
+  "frames_right": 89.67026212251669,
+  "clips_no_left": 0.005511008238957317,
+  "clips_no_right": 0.15430823069080488
+ },
+ "slovo": {
+  "frames_body": 99.95641536261499,
+  "frames_left": 77.79071820745675,
+  "frames_right": 75.12848281571047,
+  "clips_no_left": 10.875,
+  "clips_no_right": 12.545
+ },
+ "include": {
+  "frames_body": 99.96146195009872,
+  "frames_left": 82.3205778505311,
+  "frames_right": 73.2887270698603,
+  "clips_no_left": 0.5135387488328664,
+  "clips_no_right": 0.02334267040149393
+ },
+ "lsa64": {
+  "frames_body": 100.0,
+  "frames_left": 23.811437464294862,
+  "frames_right": 89.81187085081655,
+  "clips_no_left": 67.625,
+  "clips_no_right": 0.53125
+ },
+ "wlpsl": {
+  "frames_body": 100.0,
+  "frames_left": 97.61536677746,
+  "frames_right": 95.234598438587,
+  "clips_no_left": 0.0,
+  "clips_no_right": 0.0
+ },
+ "ssl": {
+  "frames_body": 99.96787865268793,
+  "frames_left": 59.53870176221281,
+  "frames_right": 72.1507918804372,
+  "clips_no_left": 29.86307837582625,
+  "clips_no_right": 3.6118980169971673
+ }
+}

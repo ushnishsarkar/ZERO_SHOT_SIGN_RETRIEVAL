@@ -1,0 +1,81 @@
+{
+ "autsl": {
+  "clips": 36291,
+  "groups": 26,
+  "dup_clips": 53,
+  "groups_label_conflict": 0,
+  "groups_signer_differs": 0,
+  "groups_cross_split": 0,
+  "dedup_effect": {
+   "cells": 1245,
+   "min": -1.4210854715202004e-14,
+   "max": 1.4210854715202004e-14
+  }
+ },
+ "slovo": {
+  "clips": 20000,
+  "groups": 1,
+  "dup_clips": 2,
+  "groups_label_conflict": 1,
+  "groups_signer_differs": 0,
+  "groups_cross_split": 0,
+  "dedup_effect": {
+   "cells": 1245,
+   "min": -1.4210854715202004e-14,
+   "max": 7.105427357601002e-15
+  }
+ },
+ "include": {
+  "clips": 4284,
+  "groups": 0,
+  "dup_clips": 0,
+  "groups_label_conflict": 0,
+  "groups_signer_differs": 0,
+  "groups_cross_split": 0,
+  "dedup_effect": {
+   "cells": 1245,
+   "min": -2.842170943040401e-14,
+   "max": 1.4210854715202004e-14
+  }
+ },
+ "lsa64": {
+  "clips": 3200,
+  "groups": 0,
+  "dup_clips": 0,
+  "groups_label_conflict": 0,
+  "groups_signer_differs": 0,
+  "groups_cross_split": 0,
+  "dedup_effect": {
+   "cells": 1245,
+   "min": -1.4210854715202004e-14,
+   "max": 0.0
+  }
+ },
+ "wlpsl": {
+  "clips": 248,
+  "groups": 0,
+  "dup_clips": 0,
+  "groups_label_conflict": 0,
+  "groups_signer_differs": 0,
+  "groups_cross_split": 0,
+  "dedup_effect": {
+   "cells": 1245,
+   "min": 0.0,
+   "max": 1.4210854715202004e-14
+  }
+ },
+ "ssl": {
+  "clips": 4236,
+  "groups": 42,
+  "dup_clips": 86,
+  "groups_label_conflict": 23,
+  "groups_signer_differs": 0,
+  "groups_cross_split": 0,
+  "dedup_effect": {
+   "cells": 1245,
+   "min": -0.3566333808844462,
+   "max": 0.45173561578697274
+  }
+ },
+ "runs_checked": 415
+}

@@ -1,0 +1,6 @@
+# Landmark extraction (extractor/). Use a separate environment (Python 3.12.4 in the study); the extractor
+# checks these exact versions and records them in every archive.
+mediapipe==0.10.18
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.3

@@ -1,0 +1,388 @@
+{
+ "run": "H-G_u0_Linfonce_X_s0",
+ "hit@1": 18.7746170678337,
+ "n_queries": 2285,
+ "threshold": 0.5,
+ "sample50": {
+  "n": 50,
+  "landmark_failure": 3,
+  "other": 47,
+  "near_duplicate": "not available (duplicates.py covers the cached datasets only)",
+  "rank_correct": {
+   "median": 693.0,
+   "le10": 5,
+   "le100": 7,
+   "gt1000": 19
+  }
+ },
+ "all_failures": {
+  "n": 1856,
+  "landmark_failure": 146,
+  "other": 1710,
+  "near_duplicate": "not available (duplicates.py covers the cached datasets only)",
+  "rank_correct": {
+   "median": 632.5,
+   "le10": 214,
+   "le100": 505,
+   "gt1000": 782
+  }
+ },
+ "sample_items": [
+  {
+   "query": "xIh1wMuXgJs_1",
+   "word": "wood",
+   "rank": 396,
+   "hand_rate_query": 0.8450704225352113,
+   "hand_rate_entry": 0.8412698412698413
+  },
+  {
+   "query": "cZBoXXZqXT0_2",
+   "word": "calculation",
+   "rank": 369,
+   "hand_rate_query": 0.71,
+   "hand_rate_entry": 0.9382716049382716
+  },
+  {
+   "query": "upaDJQnr9nw",
+   "word": "independent",
+   "rank": 2327,
+   "hand_rate_query": 0.873015873015873,
+   "hand_rate_entry": 0.4864864864864865
+  },
+  {
+   "query": "xxTBbeG-pKY_1",
+   "word": "mixer",
+   "rank": 2197,
+   "hand_rate_query": 0.9402985074626866,
+   "hand_rate_entry": 0.9384615384615385
+  },
+  {
+   "query": "xIOA0k1ZLMk",
+   "word": "hot air balloon",
+   "rank": 110,
+   "hand_rate_query": 0.9645390070921985,
+   "hand_rate_entry": 0.9230769230769231
+  },
+  {
+   "query": "FCHXqa0qVDo",
+   "word": "mile",
+   "rank": 1324,
+   "hand_rate_query": 0.9176470588235294,
+   "hand_rate_entry": 0.7777777777777778
+  },
+  {
+   "query": "OjPz3neEd7U_1",
+   "word": "measure",
+   "rank": 1437,
+   "hand_rate_query": 0.8620689655172413,
+   "hand_rate_entry": 0.8620689655172413
+  },
+  {
+   "query": "HTy7MUaROK8",
+   "word": "january",
+   "rank": 237,
+   "hand_rate_query": 0.6451612903225806,
+   "hand_rate_entry": 0.92
+  },
+  {
+   "query": "e86DlT0gzqI_1",
+   "word": "krishna",
+   "rank": 220,
+   "hand_rate_query": 0.8461538461538461,
+   "hand_rate_entry": 0.9259259259259259
+  },
+  {
+   "query": "CELYbb3X9fk",
+   "word": "mechanic",
+   "rank": 168,
+   "hand_rate_query": 0.9591836734693877,
+   "hand_rate_entry": 0.9468085106382979
+  },
+  {
+   "query": "u6x6Qk463V4",
+   "word": "leaf",
+   "rank": 4,
+   "hand_rate_query": 0.8983050847457628,
+   "hand_rate_entry": 0.9122807017543859
+  },
+  {
+   "query": "Nfxj5lRpg2o_1",
+   "word": "pakistan",
+   "rank": 4534,
+   "hand_rate_query": 0.7222222222222222,
+   "hand_rate_entry": 0.9019607843137255
+  },
+  {
+   "query": "m105B5k5IYY_1",
+   "word": "kannada",
+   "rank": 695,
+   "hand_rate_query": 0.8947368421052632,
+   "hand_rate_entry": 0.8764044943820225
+  },
+  {
+   "query": "ok8DLBVJmKU_1",
+   "word": "chief minister",
+   "rank": 2,
+   "hand_rate_query": 0.9130434782608695,
+   "hand_rate_entry": 0.9310344827586207
+  },
+  {
+   "query": "akYhM0X2Udc_1",
+   "word": "start",
+   "rank": 19,
+   "hand_rate_query": 0.8,
+   "hand_rate_entry": 0.8857142857142857
+  },
+  {
+   "query": "pMUP28lpEtI",
+   "word": "grow",
+   "rank": 2984,
+   "hand_rate_query": 0.9306930693069307,
+   "hand_rate_entry": 0.9512195121951219
+  },
+  {
+   "query": "bewlQQs7I0k_2",
+   "word": "perfect",
+   "rank": 628,
+   "hand_rate_query": 0.803921568627451,
+   "hand_rate_entry": 0.6226415094339622
+  },
+  {
+   "query": "if8EmpcZpQo_1",
+   "word": "move",
+   "rank": 353,
+   "hand_rate_query": 0.6363636363636364,
+   "hand_rate_entry": 0.9135802469135802
+  },
+  {
+   "query": "MF1FXsA8yXw",
+   "word": "hot",
+   "rank": 2674,
+   "hand_rate_query": 0.9090909090909091,
+   "hand_rate_entry": 0.8709677419354839
+  },
+  {
+   "query": "IRT4-x0KYrI_1",
+   "word": "tree",
+   "rank": 767,
+   "hand_rate_query": 0.8444444444444444,
+   "hand_rate_entry": 0.9047619047619048
+  },
+  {
+   "query": "IjyH501MJjY_1",
+   "word": "agra",
+   "rank": 3,
+   "hand_rate_query": 0.8787878787878788,
+   "hand_rate_entry": 0.9245283018867925
+  },
+  {
+   "query": "mHIxXjMGN8c_1",
+   "word": "blood pressure",
+   "rank": 986,
+   "hand_rate_query": 0.95,
+   "hand_rate_entry": 0.9298245614035088
+  },
+  {
+   "query": "BSezNX5k4dA_2",
+   "word": "law",
+   "rank": 1566,
+   "hand_rate_query": 0.9253731343283582,
+   "hand_rate_entry": 0.9444444444444444
+  },
+  {
+   "query": "UgLgrXYY9Es",
+   "word": "shine",
+   "rank": 2170,
+   "hand_rate_query": 0.9122807017543859,
+   "hand_rate_entry": 0.9230769230769231
+  },
+  {
+   "query": "uhJRFZWXPEo",
+   "word": "warm",
+   "rank": 2606,
+   "hand_rate_query": 0.95,
+   "hand_rate_entry": 0.9230769230769231
+  },
+  {
+   "query": "aFGQehtPlPc",
+   "word": "disease",
+   "rank": 235,
+   "hand_rate_query": 0.9578947368421052,
+   "hand_rate_entry": 0.98
+  },
+  {
+   "query": "Gu2kSZvVPUs_1",
+   "word": "mason",
+   "rank": 213,
+   "hand_rate_query": 0.8913043478260869,
+   "hand_rate_entry": 0.9354838709677419
+  },
+  {
+   "query": "Iu0WhShkyw0",
+   "word": "pause",
+   "rank": 394,
+   "hand_rate_query": 0.9365079365079365,
+   "hand_rate_entry": 0.9047619047619048
+  },
+  {
+   "query": "tgJL-RUAvO8",
+   "word": "weird",
+   "rank": 391,
+   "hand_rate_query": 0.8620689655172413,
+   "hand_rate_entry": 0.8888888888888888
+  },
+  {
+   "query": "yRHS5fY6bVQ_1",
+   "word": "shift",
+   "rank": 146,
+   "hand_rate_query": 0.918918918918919,
+   "hand_rate_entry": 0.9
+  },
+  {
+   "query": "pobP84igDt4",
+   "word": "fresh",
+   "rank": 1032,
+   "hand_rate_query": 0.8387096774193549,
+   "hand_rate_entry": 0.8787878787878788
+  },
+  {
+   "query": "SAPfIHh1BPg_1",
+   "word": "cat",
+   "rank": 3331,
+   "hand_rate_query": 0.9076923076923077,
+   "hand_rate_entry": 0.9315068493150684
+  },
+  {
+   "query": "ik8ITcJ1pTQ_1",
+   "word": "hardworking",
+   "rank": 21,
+   "hand_rate_query": 0.9402985074626866,
+   "hand_rate_entry": 0.8888888888888888
+  },
+  {
+   "query": "_pzmJOER_y8",
+   "word": "ooty",
+   "rank": 272,
+   "hand_rate_query": 0.9354838709677419,
+   "hand_rate_entry": 0.8918918918918919
+  },
+  {
+   "query": "WzjR1buH7o8",
+   "word": "learn",
+   "rank": 4,
+   "hand_rate_query": 0.9272727272727272,
+   "hand_rate_entry": 0.9230769230769231
+  },
+  {
+   "query": "WPgq1Rr9M9s_2",
+   "word": "resistor",
+   "rank": 219,
+   "hand_rate_query": 0.3258426966292135,
+   "hand_rate_entry": 0.8487394957983193
+  },
+  {
+   "query": "c3ekz0r_Xwg_1",
+   "word": "busy",
+   "rank": 1854,
+   "hand_rate_query": 0.8867924528301887,
+   "hand_rate_entry": 0.9310344827586207
+  },
+  {
+   "query": "WOUQtem-BE0",
+   "word": "bengali",
+   "rank": 4074,
+   "hand_rate_query": 0.8409090909090909,
+   "hand_rate_entry": 0.8888888888888888
+  },
+  {
+   "query": "f0qHlVNwotw_1",
+   "word": "wedding",
+   "rank": 1534,
+   "hand_rate_query": 0.9494949494949495,
+   "hand_rate_entry": 0.8142857142857143
+  },
+  {
+   "query": "PvzM89FGSp0",
+   "word": "advertisement",
+   "rank": 3414,
+   "hand_rate_query": 0.8292682926829268,
+   "hand_rate_entry": 0.8947368421052632
+  },
+  {
+   "query": "ezlHYwdmu_c_2",
+   "word": "work",
+   "rank": 2,
+   "hand_rate_query": 0.8548387096774194,
+   "hand_rate_entry": 0.8857142857142857
+  },
+  {
+   "query": "r5N3Xy-KNAU",
+   "word": "music",
+   "rank": 593,
+   "hand_rate_query": 0.9272727272727272,
+   "hand_rate_entry": 0.3717948717948718
+  },
+  {
+   "query": "_MfSh3vAg-8_1",
+   "word": "trunk",
+   "rank": 957,
+   "hand_rate_query": 0.7666666666666667,
+   "hand_rate_entry": 0.8723404255319149
+  },
+  {
+   "query": "rihHzABTIPg",
+   "word": "drawer",
+   "rank": 1857,
+   "hand_rate_query": 0.7222222222222222,
+   "hand_rate_entry": 0.5733333333333334
+  },
+  {
+   "query": "yk1x10hOd1M",
+   "word": "pen",
+   "rank": 691,
+   "hand_rate_query": 0.8974358974358975,
+   "hand_rate_entry": 0.9183673469387755
+  },
+  {
+   "query": "YFFVY9bYiW8",
+   "word": "mizoram",
+   "rank": 820,
+   "hand_rate_query": 0.8032786885245902,
+   "hand_rate_entry": 0.9
+  },
+  {
+   "query": "XDNgMT4swe4",
+   "word": "grow",
+   "rank": 1332,
+   "hand_rate_query": 0.9615384615384616,
+   "hand_rate_entry": 0.9512195121951219
+  },
+  {
+   "query": "672SUsSwn10",
+   "word": "day",
+   "rank": 2097,
+   "hand_rate_query": 0.6595744680851063,
+   "hand_rate_entry": 0.8620689655172413
+  },
+  {
+   "query": "6zvOKDKmWRc_1",
+   "word": "blouse",
+   "rank": 891,
+   "hand_rate_query": 0.8928571428571429,
+   "hand_rate_entry": 0.9523809523809523
+  },
+  {
+   "query": "eSD8MwwgEhw_1",
+   "word": "discount",
+   "rank": 122,
+   "hand_rate_query": 0.9397590361445783,
+   "hand_rate_entry": 0.927536231884058
+  }
+ ],
+ "hand_rate_median": {
+  "query_success": 0.8831168831168831,
+  "query_failure": 0.8913043478260869,
+  "entry_success": 0.8857142857142857,
+  "entry_failure": 0.8913043478260869
+ }
+}

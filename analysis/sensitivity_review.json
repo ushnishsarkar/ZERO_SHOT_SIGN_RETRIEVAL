@@ -1,0 +1,4387 @@
+{
+ "S1_transfer_4targets": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "S-G",
+    "b": "raw-all",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 38.39452435046517,
+    "ci": [
+     29.462666666666664,
+     47.50850610534376
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 41.27,
+     "slovo": 29.417,
+     "include": 53.297,
+     "lsa64": 29.594
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "raw-hands",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 36.42309565747674,
+    "ci": [
+     29.758375,
+     43.271136827774
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 39.412,
+     "slovo": 28.407,
+     "include": 46.655,
+     "lsa64": 31.219
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "untrained",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 38.17635744270479,
+    "ci": [
+     32.5355625,
+     43.889346494213754
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 41.084,
+     "slovo": 29.747,
+     "include": 46.374,
+     "lsa64": 35.5
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 38.021558344678915,
+    "ci": [
+     31.090381249999997,
+     45.09944052076239
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 42.973,
+     "slovo": 31.149,
+     "include": 46.901,
+     "lsa64": 31.062
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-isa",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 25.141496759416835,
+    "ci": [
+     15.706562499999997,
+     34.75975153165418
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 30.708,
+     "slovo": 20.444,
+     "include": 38.336,
+     "lsa64": 11.078
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "raw-all",
+    "protocol": "4+1-xs",
+    "status": "done",
+    "mean_diff": 42.36214902427955,
+    "ci": [
+     28.38191666666667,
+     56.27166439754935
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 50.783,
+     "slovo": 35.692,
+     "include": 61.64,
+     "lsa64": 21.333
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "raw-hands",
+    "protocol": "4+1-xs",
+    "status": "done",
+    "mean_diff": 38.57379644599501,
+    "ci": [
+     28.053958333333338,
+     49.032652598139315
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 47.066,
+     "slovo": 33.853,
+     "include": 50.886,
+     "lsa64": 22.49
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "untrained",
+    "protocol": "4+1-xs",
+    "status": "done",
+    "mean_diff": 41.6037714502496,
+    "ci": [
+     31.910187499999996,
+     51.24979010664851
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 50.181,
+     "slovo": 37.023,
+     "include": 52.205,
+     "lsa64": 27.005
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "protocol": "4+1-xs",
+    "status": "done",
+    "mean_diff": 42.37317374347628,
+    "ci": [
+     31.284495192307688,
+     52.98690719310188
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 53.69,
+     "slovo": 39.142,
+     "include": 52.171,
+     "lsa64": 24.49
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-isa",
+    "protocol": "4+1-xs",
+    "status": "done",
+    "mean_diff": 24.109881112434763,
+    "ci": [
+     11.245367809734512,
+     35.52416652484681
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 32.947,
+     "slovo": 21.462,
+     "include": 37.978,
+     "lsa64": 4.052
+    },
+    "p_holm": 0.0048828125,
+    "claim": "a > b"
+   }
+  ]
+ },
+ "S1_geometry_4targets": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "H-G",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.4007329414178648,
+    "ci": [
+     -0.37503975678203716,
+     1.141487536870765
+    ],
+    "p": 0.1513671875,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.224,
+     "slovo": 0.323,
+     "include": 0.826,
+     "lsa64": 0.229
+    },
+    "p_holm": 0.60546875,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-G",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.6289040128538813,
+    "ci": [
+     -0.4305899662744991,
+     1.514259140162146
+    ],
+    "p": 0.05224609375,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.392,
+     "slovo": 0.685,
+     "include": 0.772,
+     "lsa64": 0.667
+    },
+    "p_holm": 0.3134765625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-G",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.22817107143601648,
+    "ci": [
+     -0.27754147634076826,
+     0.8222439195509779
+    ],
+    "p": 0.26611328125,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 0.168,
+     "slovo": 0.362,
+     "include": -0.055,
+     "lsa64": 0.438
+    },
+    "p_holm": 0.79833984375,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.1570634363537232,
+    "ci": [
+     -1.0295661467785564,
+     1.2209650763953863
+    ],
+    "p": 0.5336947142111965,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.233,
+     "slovo": 0.158,
+     "include": 0.164,
+     "lsa64": 0.073
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.014428597626819,
+    "ci": [
+     0.5280319616482009,
+     1.4798113943539721
+    ],
+    "p": 0.0009765625,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.779,
+     "slovo": 1.382,
+     "include": 0.585,
+     "lsa64": 1.312
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-P",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.8573651612730959,
+    "ci": [
+     -0.20632272863997514,
+     1.6398668928151956
+    ],
+    "p": 0.02099609375,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.546,
+     "slovo": 1.223,
+     "include": 0.421,
+     "lsa64": 1.24
+    },
+    "p_holm": 0.14697265625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-F",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.7624776578165798,
+    "ci": [
+     0.21875,
+     1.3353476769566572
+    ],
+    "p": 0.005847075797320481,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.93,
+     "slovo": 1.057,
+     "include": 1.052,
+     "lsa64": 0.01
+    },
+    "p_holm": 0.046776606378563845,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.2062332262580064,
+    "ci": [
+     0.6088541666666666,
+     1.8279648780218587
+    ],
+    "p": 0.00244140625,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.465,
+     "slovo": 1.615,
+     "include": 1.13,
+     "lsa64": 0.615
+    },
+    "p_holm": 0.0244140625,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.4437555684414267,
+    "ci": [
+     -0.18497310570626327,
+     0.8504402817859132
+    ],
+    "p": 0.10986328125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.535,
+     "slovo": 0.558,
+     "include": 0.078,
+     "lsa64": 0.604
+    },
+    "p_holm": 0.54931640625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.21766664795348944,
+    "ci": [
+     -1.1836739660976043,
+     0.5300904271905248
+    ],
+    "p": 0.5693359375,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": 0.038,
+     "slovo": -0.123,
+     "include": -0.67,
+     "lsa64": -0.115
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.9478380459510086,
+    "ci": [
+     0.4690348420221054,
+     1.4546066575275762
+    ],
+    "p": 0.0009765625,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.73,
+     "slovo": 1.283,
+     "include": 0.382,
+     "lsa64": 1.396
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-T",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.165504693904498,
+    "ci": [
+     0.15835243217960127,
+     2.0259402284066126
+    ],
+    "p": 0.00341796875,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.693,
+     "slovo": 1.407,
+     "include": 1.052,
+     "lsa64": 1.51
+    },
+    "p_holm": 0.03076171875,
+    "claim": "a > b"
+   }
+  ]
+ },
+ "S1_geometry_infonce_4targets": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "H-G~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.32074462349979765,
+    "ci": [
+     -0.2772343868020002,
+     1.122974251977076
+    ],
+    "p": 0.38037109375,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 0.532,
+     "slovo": 0.445,
+     "include": 0.514,
+     "lsa64": -0.208
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.10247730435948377,
+    "ci": [
+     -0.3984882992371072,
+     0.7122536638603023
+    ],
+    "p": 0.7333984375,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -0.118,
+     "slovo": 0.702,
+     "include": -0.133,
+     "lsa64": -0.042
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.21826731914031386,
+    "ci": [
+     -1.403858384547518,
+     0.7607410239453252
+    ],
+    "p": 0.7333984375,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.649,
+     "slovo": 0.257,
+     "include": -0.647,
+     "lsa64": 0.167
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "E-P~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.7157738203514624,
+    "ci": [
+     -0.0383273893046443,
+     1.4328113093501773
+    ],
+    "p": 0.02099609375,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.806,
+     "slovo": 1.032,
+     "include": 0.483,
+     "lsa64": 0.542
+    },
+    "p_holm": 0.14697265625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.4466823131367192,
+    "ci": [
+     0.804992009666357,
+     2.4396417991892783
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.041,
+     "slovo": 2.892,
+     "include": 1.084,
+     "lsa64": 0.771
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.7309084927852568,
+    "ci": [
+     -0.12269586559548884,
+     1.5475336958232375
+    ],
+    "p": 0.01220703125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.234,
+     "slovo": 1.86,
+     "include": 0.6,
+     "lsa64": 0.229
+    },
+    "p_holm": 0.09765625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "E-F~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.3409274142975036,
+    "ci": [
+     0.3628028040698794,
+     2.1091602349445666
+    ],
+    "p": 0.00244140625,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 1.482,
+     "slovo": 2.177,
+     "include": 1.715,
+     "lsa64": -0.01
+    },
+    "p_holm": 0.02197265625,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.9196524538347391,
+    "ci": [
+     0.46128150746741764,
+     1.4872497661365809
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.689,
+     "slovo": 1.435,
+     "include": 1.169,
+     "lsa64": 0.385
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.4212749604627645,
+    "ci": [
+     -1.10802788071823,
+     0.2785940241152538
+    ],
+    "p": 0.20361328125,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -0.794,
+     "slovo": -0.742,
+     "include": -0.546,
+     "lsa64": 0.396
+    },
+    "p_holm": 0.814453125,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "E-T~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -1.5356545708278955,
+    "ci": [
+     -2.696891565325854,
+     -0.3873049045677111
+    ],
+    "p": 0.0009765625,
+    "datasets_positive": 0,
+    "per_dataset": {
+     "autsl": -0.834,
+     "slovo": -2.78,
+     "include": -2.393,
+     "lsa64": -0.135
+    },
+    "p_holm": 0.009765625,
+    "claim": "b > a"
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.9470487813082773,
+    "ci": [
+     -1.9863179373390958,
+     0.05159322674124667
+    ],
+    "p": 0.04248046875,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -0.376,
+     "slovo": -1.178,
+     "include": -2.463,
+     "lsa64": 0.229
+    },
+    "p_holm": 0.21240234375,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.5886057895196183,
+    "ci": [
+     -0.2665909258748975,
+     1.2943760160921478
+    ],
+    "p": 0.02685546875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 0.458,
+     "slovo": 1.602,
+     "include": -0.07,
+     "lsa64": 0.365
+    },
+    "p_holm": 0.1611328125,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S1_loss_4targets": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "S-G~infonce",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.990734033126341,
+    "ci": [
+     1.4081355238540685,
+     4.457590037418154
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.7,
+     "slovo": 4.922,
+     "include": 3.695,
+     "lsa64": 0.646
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G~proxynca",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.5675068930751714,
+    "ci": [
+     1.6679139382600567,
+     5.334183291541518
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 3.126,
+     "slovo": 6.023,
+     "include": 4.194,
+     "lsa64": 0.927
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G~infonce",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.544295642550011,
+    "ci": [
+     0.8741583513589243,
+     4.207600561272219
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.883,
+     "slovo": 4.817,
+     "include": 3.103,
+     "lsa64": 0.375
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G~proxynca",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.7276270473177604,
+    "ci": [
+     1.005133848612605,
+     4.516408342666349
+    ],
+    "p": 0.0009765625,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.49,
+     "slovo": 4.14,
+     "include": 3.937,
+     "lsa64": 0.344
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G~infonce",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.464307324631944,
+    "ci": [
+     0.6508175475522281,
+     4.401442547552228
+    ],
+    "p": 0.00341796875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 2.191,
+     "slovo": 4.938,
+     "include": 2.791,
+     "lsa64": -0.062
+    },
+    "p_holm": 0.0205078125,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G~proxynca",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -2.829232316442225,
+    "ci": [
+     -5.765275251324939,
+     0.20717492984097596
+    ],
+    "p": 0.01220703125,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -1.189,
+     "slovo": -5.812,
+     "include": 0.32,
+     "lsa64": -4.635
+    },
+    "p_holm": 0.06103515625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "S-P~infonce",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.960575898814382,
+    "ci": [
+     1.8925446289366998,
+     3.9343163392578737
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.786,
+     "slovo": 3.797,
+     "include": 3.843,
+     "lsa64": 1.417
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-P~proxynca",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.222254032955121,
+    "ci": [
+     2.0386458333333324,
+     4.808831267539759
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.874,
+     "slovo": 2.748,
+     "include": 5.465,
+     "lsa64": 1.802
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-P~infonce",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.834119230326543,
+    "ci": [
+     1.1959825880125259,
+     4.348463377533008
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.474,
+     "slovo": 4.433,
+     "include": 4.022,
+     "lsa64": 0.406
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-P~proxynca",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.485809261347726,
+    "ci": [
+     -0.1285625941463889,
+     3.4835228683743464
+    ],
+    "p": 0.01611328125,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 1.349,
+     "slovo": -0.025,
+     "include": 3.952,
+     "lsa64": 0.667
+    },
+    "p_holm": 0.064453125,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.3928296143242824,
+    "ci": [
+     1.6207831501403192,
+     5.065516058621767
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 3.048,
+     "slovo": 5.307,
+     "include": 4.342,
+     "lsa64": 0.875
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-P~proxynca",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.0508156944257685,
+    "ci": [
+     -1.799687500000001,
+     1.988147023320484
+    ],
+    "p": 0.7333984375,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": 0.84,
+     "slovo": -1.908,
+     "include": 2.354,
+     "lsa64": -1.49
+    },
+    "p_holm": 0.7333984375,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "S-F~infonce",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.114578145124303,
+    "ci": [
+     1.4884541507077043,
+     4.618288899282818
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.999,
+     "slovo": 4.877,
+     "include": 3.843,
+     "lsa64": 0.74
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-F~proxynca",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.2980504306331184,
+    "ci": [
+     1.6734374999999997,
+     5.023987761147492
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.803,
+     "slovo": 5.13,
+     "include": 4.249,
+     "lsa64": 1.01
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F~infonce",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.2495476162201116,
+    "ci": [
+     0.9219821874025579,
+     3.5156249999999947
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.671,
+     "slovo": 3.577,
+     "include": 3.22,
+     "lsa64": 0.531
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F~proxynca",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.2284152819544247,
+    "ci": [
+     0.6642854518567537,
+     3.8233964764577464
+    ],
+    "p": 0.00244140625,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 1.804,
+     "slovo": 4.015,
+     "include": 3.126,
+     "lsa64": -0.031
+    },
+    "p_holm": 0.01953125,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.8279973727010357,
+    "ci": [
+     1.1870483556529148,
+     4.409558777673836
+    ],
+    "p": 0.0009765625,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.223,
+     "slovo": 4.697,
+     "include": 3.882,
+     "lsa64": 0.51
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F~proxynca",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -16.046826845103322,
+    "ci": [
+     -20.223172357343316,
+     -12.00785462189891
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 0,
+    "per_dataset": {
+     "autsl": -11.839,
+     "slovo": -21.882,
+     "include": -17.852,
+     "lsa64": -12.615
+    },
+    "p_holm": 0.01171875,
+    "claim": "b > a"
+   },
+   {
+    "a": "S-T~infonce",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.9765868961649304,
+    "ci": [
+     1.8889778016157583,
+     3.972600561272215
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.69,
+     "slovo": 3.902,
+     "include": 3.898,
+     "lsa64": 1.417
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-T~proxynca",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.1434494939744795,
+    "ci": [
+     1.9781419635722344,
+     4.598422591206737
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.913,
+     "slovo": 2.795,
+     "include": 5.2,
+     "lsa64": 1.667
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-T~infonce",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.3996879917800507,
+    "ci": [
+     0.8969198238228889,
+     3.6896047708138497
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.456,
+     "slovo": 4.097,
+     "include": 2.775,
+     "lsa64": 0.271
+    },
+    "p_holm": 0.01171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-T~proxynca",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.114096115426456,
+    "ci": [
+     -0.39300441512128853,
+     2.7858199811888498
+    ],
+    "p": 0.026231237263180107,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 1.157,
+     "slovo": -0.415,
+     "include": 3.329,
+     "lsa64": 0.385
+    },
+    "p_holm": 0.07869371178954032,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 1.0817000689056446,
+    "ci": [
+     0.3549315949485461,
+     1.6441936565373823
+    ],
+    "p": 0.00244140625,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.584,
+     "slovo": 1.44,
+     "include": 1.052,
+     "lsa64": 0.25
+    },
+    "p_holm": 0.01953125,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-T~proxynca",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.5310768166734962,
+    "ci": [
+     -1.3682291666666717,
+     0.18461877600506207
+    ],
+    "p": 0.09228515625,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": 0.423,
+     "slovo": -1.652,
+     "include": -0.312,
+     "lsa64": -0.583
+    },
+    "p_holm": 0.1845703125,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S2_transfer_datasetunit": {
+  "rows": [
+   {
+    "a": "S-G",
+    "b": "raw-all",
+    "status": "done",
+    "mean_diff": 39.738200775765755,
+    "ci_t": [
+     28.522645118236056,
+     50.95375643329545
+    ],
+    "p": 0.0002671106540688923,
+    "datasets_positive": 6,
+    "p_holm": 0.0012768451714096352
+   },
+   {
+    "a": "S-G",
+    "b": "raw-hands",
+    "status": "done",
+    "mean_diff": 36.763766940597314,
+    "ci_t": [
+     28.78224923688962,
+     44.74528464430501
+    ],
+    "p": 7.565600658106028e-05,
+    "datasets_positive": 6,
+    "p_holm": 0.0006052480526484822
+   },
+   {
+    "a": "S-G",
+    "b": "untrained",
+    "status": "done",
+    "mean_diff": 36.03462159445522,
+    "ci_t": [
+     28.49165573142328,
+     43.577587457487155
+    ],
+    "p": 6.337048782053716e-05,
+    "datasets_positive": 6,
+    "p_holm": 0.0005703343903848345
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "status": "done",
+    "mean_diff": 38.3173005350445,
+    "ci_t": [
+     30.713648101961653,
+     45.92095296812735
+    ],
+    "p": 4.88592107695349e-05,
+    "datasets_positive": 6,
+    "p_holm": 0.000488592107695349
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-isa",
+    "status": "done",
+    "mean_diff": 22.975330695724207,
+    "ci_t": [
+     12.543209732242833,
+     33.40745165920558
+    ],
+    "p": 0.00239043404740932,
+    "datasets_positive": 6,
+    "p_holm": 0.00478086809481864
+   },
+   {
+    "a": "S-G",
+    "b": "raw-all",
+    "status": "done",
+    "mean_diff": 43.04087007635442,
+    "ci_t": [
+     28.635129709045046,
+     57.4466104436638
+    ],
+    "p": 0.0005964882262645376,
+    "datasets_positive": 6,
+    "p_holm": 0.001789464678793613
+   },
+   {
+    "a": "S-G",
+    "b": "raw-hands",
+    "status": "done",
+    "mean_diff": 37.91773426618834,
+    "ci_t": [
+     27.316611801424813,
+     48.51885673095187
+    ],
+    "p": 0.00025536903428192704,
+    "datasets_positive": 6,
+    "p_holm": 0.0012768451714096352
+   },
+   {
+    "a": "S-G",
+    "b": "untrained",
+    "status": "done",
+    "mean_diff": 39.45975179943193,
+    "ci_t": [
+     29.215062641818445,
+     49.704440957045406
+    ],
+    "p": 0.0001792825334141061,
+    "datasets_positive": 6,
+    "p_holm": 0.0012549777338987428
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "status": "done",
+    "mean_diff": 41.74866497993313,
+    "ci_t": [
+     30.6399657047403,
+     52.857364255125965
+    ],
+    "p": 0.0002016703631351466,
+    "datasets_positive": 6,
+    "p_holm": 0.0012549777338987428
+   },
+   {
+    "a": "S-G",
+    "b": "dtw-isa",
+    "status": "done",
+    "mean_diff": 21.671497214976483,
+    "ci_t": [
+     7.976521840015014,
+     35.366472589937956
+    ],
+    "p": 0.009654842789316437,
+    "datasets_positive": 6,
+    "p_holm": 0.009654842789316437
+   }
+  ]
+ },
+ "S2_geometry_datasetunit": {
+  "rows": [
+   {
+    "a": "H-G",
+    "b": "E-G",
+    "status": "done",
+    "mean_diff": 0.3819107128051044,
+    "ci_t": [
+     0.14308823530505085,
+     0.620733190305158
+    ],
+    "p": 0.009257336634692562,
+    "datasets_positive": 6,
+    "p_holm": 0.11108803961631075
+   },
+   {
+    "a": "H-G",
+    "b": "S-G",
+    "status": "done",
+    "mean_diff": 0.7105412405556453,
+    "ci_t": [
+     0.18509295533109027,
+     1.2359895257802003
+    ],
+    "p": 0.017733040438533916,
+    "datasets_positive": 6,
+    "p_holm": 0.15959736394680524
+   },
+   {
+    "a": "E-G",
+    "b": "S-G",
+    "status": "done",
+    "mean_diff": 0.32863052775054097,
+    "ci_t": [
+     -0.18364989515999447,
+     0.8409109506610764
+    ],
+    "p": 0.16005340163371937,
+    "datasets_positive": 4,
+    "p_holm": 0.5546879825560952
+   },
+   {
+    "a": "H-P",
+    "b": "E-P",
+    "status": "done",
+    "mean_diff": -0.08607072736634912,
+    "ci_t": [
+     -1.0422981630899555,
+     0.8701567083572572
+    ],
+    "p": 0.826190311917924,
+    "datasets_positive": 5,
+    "p_holm": 0.826190311917924
+   },
+   {
+    "a": "H-P",
+    "b": "S-P",
+    "status": "done",
+    "mean_diff": 0.6450110720655281,
+    "ci_t": [
+     -0.2969111840155586,
+     1.586933328146615
+    ],
+    "p": 0.1386719956390238,
+    "datasets_positive": 5,
+    "p_holm": 0.5546879825560952
+   },
+   {
+    "a": "E-P",
+    "b": "S-P",
+    "status": "done",
+    "mean_diff": 0.7310817994318771,
+    "ci_t": [
+     0.2678688360438392,
+     1.194294762819915
+    ],
+    "p": 0.009756835163374545,
+    "datasets_positive": 6,
+    "p_holm": 0.11108803961631075
+   },
+   {
+    "a": "H-F",
+    "b": "E-F",
+    "status": "done",
+    "mean_diff": 0.6612191419259711,
+    "ci_t": [
+     0.1624776232839817,
+     1.1599606605679604
+    ],
+    "p": 0.01908440201694754,
+    "datasets_positive": 6,
+    "p_holm": 0.15959736394680524
+   },
+   {
+    "a": "H-F",
+    "b": "S-F",
+    "status": "done",
+    "mean_diff": 1.4514748964470103,
+    "ci_t": [
+     0.5182428126870605,
+     2.38470698020696
+    ],
+    "p": 0.01034312898721424,
+    "datasets_positive": 6,
+    "p_holm": 0.11108803961631075
+   },
+   {
+    "a": "E-F",
+    "b": "S-F",
+    "status": "done",
+    "mean_diff": 0.7902557545210392,
+    "ci_t": [
+     -0.009945588834779917,
+     1.5904570978768584
+    ],
+    "p": 0.05198030746690332,
+    "datasets_positive": 6,
+    "p_holm": 0.36386215226832325
+   },
+   {
+    "a": "H-T",
+    "b": "E-T",
+    "status": "done",
+    "mean_diff": -0.25717152775467,
+    "ci_t": [
+     -0.5501071275182692,
+     0.035764072008929226
+    ],
+    "p": 0.0736516573549993,
+    "datasets_positive": 1,
+    "p_holm": 0.42257842836169357
+   },
+   {
+    "a": "H-T",
+    "b": "S-T",
+    "status": "done",
+    "mean_diff": 0.5293972160918842,
+    "ci_t": [
+     -0.5127739219061606,
+     1.571568354089929
+    ],
+    "p": 0.24847098867589593,
+    "datasets_positive": 5,
+    "p_holm": 0.5546879825560952
+   },
+   {
+    "a": "E-T",
+    "b": "S-T",
+    "status": "done",
+    "mean_diff": 0.7865687438465541,
+    "ci_t": [
+     -0.09541442768033814,
+     1.6685519153734463
+    ],
+    "p": 0.07042973806028226,
+    "datasets_positive": 5,
+    "p_holm": 0.42257842836169357
+   }
+  ]
+ },
+ "S2_geometry_infonce_datasetunit": {
+  "rows": [
+   {
+    "a": "H-G~infonce",
+    "b": "E-G~infonce",
+    "status": "done",
+    "mean_diff": 0.14123546910955612,
+    "ci_t": [
+     -0.27273686304059663,
+     0.5552078012597088
+    ],
+    "p": 0.4206154085046488,
+    "datasets_positive": 3,
+    "p_holm": 0.8412308170092976
+   },
+   {
+    "a": "H-G~infonce",
+    "b": "S-G~infonce",
+    "status": "done",
+    "mean_diff": -0.18507471419282198,
+    "ci_t": [
+     -0.7740196927351289,
+     0.40387026434948503
+    ],
+    "p": 0.45590179651215396,
+    "datasets_positive": 1,
+    "p_holm": 0.8412308170092976
+   },
+   {
+    "a": "E-G~infonce",
+    "b": "S-G~infonce",
+    "status": "done",
+    "mean_diff": -0.3263101833023781,
+    "ci_t": [
+     -0.7770159667475687,
+     0.12439560014281253
+    ],
+    "p": 0.1217989982851382,
+    "datasets_positive": 2,
+    "p_holm": 0.4871959931405528
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "E-P~infonce",
+    "status": "done",
+    "mean_diff": 0.9610876014654575,
+    "ci_t": [
+     0.31567010296062425,
+     1.6065050999702906
+    ],
+    "p": 0.012274666504528343,
+    "datasets_positive": 6,
+    "p_holm": 0.11047199854075508
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "S-P~infonce",
+    "status": "done",
+    "mean_diff": 1.5433023829107995,
+    "ci_t": [
+     0.5713207838992941,
+     2.515283981922305
+    ],
+    "p": 0.00952542864992994,
+    "datasets_positive": 6,
+    "p_holm": 0.0952542864992994
+   },
+   {
+    "a": "E-P~infonce",
+    "b": "S-P~infonce",
+    "status": "done",
+    "mean_diff": 0.5822147814453417,
+    "ci_t": [
+     -0.09525588688623599,
+     1.2596854497769194
+    ],
+    "p": 0.07818858801946006,
+    "datasets_positive": 6,
+    "p_holm": 0.3909429400973003
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "E-F~infonce",
+    "status": "done",
+    "mean_diff": 1.3318394536594458,
+    "ci_t": [
+     0.5375016936657349,
+     2.1261772136531567
+    ],
+    "p": 0.00764257055872159,
+    "datasets_positive": 5,
+    "p_holm": 0.0840682761459375
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "S-F~infonce",
+    "status": "done",
+    "mean_diff": 0.8913246727871066,
+    "ci_t": [
+     0.4320905830887682,
+     1.350558762485445
+    ],
+    "p": 0.004142787365266166,
+    "datasets_positive": 6,
+    "p_holm": 0.049713448383193984
+   },
+   {
+    "a": "E-F~infonce",
+    "b": "S-F~infonce",
+    "status": "done",
+    "mean_diff": -0.44051478087233936,
+    "ci_t": [
+     -0.895619693527544,
+     0.014590131782865334
+    ],
+    "p": 0.055284716270802954,
+    "datasets_positive": 1,
+    "p_holm": 0.33170829762481774
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "E-T~infonce",
+    "status": "done",
+    "mean_diff": -1.439628948942879,
+    "ci_t": [
+     -2.575296775638094,
+     -0.3039611222476639
+    ],
+    "p": 0.022480579087771985,
+    "datasets_positive": 0,
+    "p_holm": 0.17984463270217588
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "S-T~infonce",
+    "status": "done",
+    "mean_diff": -0.9837170780076644,
+    "ci_t": [
+     -1.946043711000104,
+     -0.02139044501522469
+    ],
+    "p": 0.04666129386581871,
+    "datasets_positive": 1,
+    "p_holm": 0.326629057060731
+   },
+   {
+    "a": "E-T~infonce",
+    "b": "S-T~infonce",
+    "status": "done",
+    "mean_diff": 0.45591187093521496,
+    "ci_t": [
+     -0.2339596220839984,
+     1.1457833639544284
+    ],
+    "p": 0.15010740038108797,
+    "datasets_positive": 4,
+    "p_holm": 0.4871959931405528
+   }
+  ]
+ },
+ "S2_loss_datasetunit": {
+  "rows": [
+   {
+    "a": "S-G~infonce",
+    "b": "S-G",
+    "status": "done",
+    "mean_diff": 3.167634379508423,
+    "ci_t": [
+     1.5517827436842728,
+     4.783486015332573
+    ],
+    "p": 0.003969460326412296,
+    "datasets_positive": 6,
+    "p_holm": 0.06748082554900903
+   },
+   {
+    "a": "S-G~proxynca",
+    "b": "S-G",
+    "status": "done",
+    "mean_diff": 3.6047711517792425,
+    "ci_t": [
+     1.6722601578409468,
+     5.537282145717538
+    ],
+    "p": 0.004905300648093596,
+    "datasets_positive": 6,
+    "p_holm": 0.07848481036949753
+   },
+   {
+    "a": "E-G~infonce",
+    "b": "E-G",
+    "status": "done",
+    "mean_diff": 2.5126936684555035,
+    "ci_t": [
+     0.962581708590464,
+     4.062805628320543
+    ],
+    "p": 0.00876572557006829,
+    "datasets_positive": 6,
+    "p_holm": 0.09642298127075119
+   },
+   {
+    "a": "E-G~proxynca",
+    "b": "E-G",
+    "status": "done",
+    "mean_diff": 2.6715792434680625,
+    "ci_t": [
+     1.0785420890676838,
+     4.2646163978684415
+    ],
+    "p": 0.007635710684304443,
+    "datasets_positive": 6,
+    "p_holm": 0.0921962709222077
+   },
+   {
+    "a": "H-G~infonce",
+    "b": "H-G",
+    "status": "done",
+    "mean_diff": 2.2720184247599553,
+    "ci_t": [
+     0.5510232469589182,
+     3.9930136025609926
+    ],
+    "p": 0.019384825624936184,
+    "datasets_positive": 5,
+    "p_holm": 0.15507860499948947
+   },
+   {
+    "a": "H-G~proxynca",
+    "b": "H-G",
+    "status": "done",
+    "mean_diff": -2.863914078087639,
+    "ci_t": [
+     -6.272460495813743,
+     0.5446323396384649
+    ],
+    "p": 0.08320347472736463,
+    "datasets_positive": 2,
+    "p_holm": 0.32915865010086814
+   },
+   {
+    "a": "S-P~infonce",
+    "b": "S-P",
+    "status": "done",
+    "mean_diff": 2.808705940529464,
+    "ci_t": [
+     1.8275286476967088,
+     3.789883233362219
+    ],
+    "p": 0.0007278494828764004,
+    "datasets_positive": 6,
+    "p_holm": 0.016740538106157207
+   },
+   {
+    "a": "S-P~proxynca",
+    "b": "S-P",
+    "status": "done",
+    "mean_diff": 3.0951119377551772,
+    "ci_t": [
+     1.7007092028390938,
+     4.489514672671261
+    ],
+    "p": 0.00230910388916409,
+    "datasets_positive": 6,
+    "p_holm": 0.046182077783281796
+   },
+   {
+    "a": "E-P~infonce",
+    "b": "E-P",
+    "status": "done",
+    "mean_diff": 2.6598389225429284,
+    "ci_t": [
+     1.1476769120503885,
+     4.172000933035468
+    ],
+    "p": 0.006273881918645961,
+    "datasets_positive": 6,
+    "p_holm": 0.0921962709222077
+   },
+   {
+    "a": "E-P~proxynca",
+    "b": "E-P",
+    "status": "done",
+    "mean_diff": 1.781673354586901,
+    "ci_t": [
+     0.11439646774164847,
+     3.4489502414321533
+    ],
+    "p": 0.04045619818794757,
+    "datasets_positive": 5,
+    "p_holm": 0.24273718912768544
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "H-P",
+    "status": "done",
+    "mean_diff": 3.7069972513747356,
+    "ci_t": [
+     1.5479034745817128,
+     5.866091028167759
+    ],
+    "p": 0.006933947541044442,
+    "datasets_positive": 6,
+    "p_holm": 0.0921962709222077
+   },
+   {
+    "a": "H-P~proxynca",
+    "b": "H-P",
+    "status": "done",
+    "mean_diff": 0.14696411611983806,
+    "ci_t": [
+     -2.492170772987695,
+     2.7860990052273715
+    ],
+    "p": 0.8917643640188624,
+    "datasets_positive": 3,
+    "p_holm": 1.0
+   },
+   {
+    "a": "S-F~infonce",
+    "b": "S-F",
+    "status": "done",
+    "mean_diff": 3.0682374012385996,
+    "ci_t": [
+     1.5715792913972222,
+     4.5648955110799765
+    ],
+    "p": 0.003272198659071275,
+    "datasets_positive": 6,
+    "p_holm": 0.06217177452235423
+   },
+   {
+    "a": "S-F~proxynca",
+    "b": "S-F",
+    "status": "done",
+    "mean_diff": 3.102160866530642,
+    "ci_t": [
+     1.5425887409451173,
+     4.661732992116167
+    ],
+    "p": 0.0037285145674683657,
+    "datasets_positive": 6,
+    "p_holm": 0.06711326221443058
+   },
+   {
+    "a": "E-F~infonce",
+    "b": "E-F",
+    "status": "done",
+    "mean_diff": 1.8374668658452205,
+    "ci_t": [
+     0.5068865199421111,
+     3.1680472117483296
+    ],
+    "p": 0.016390147568136466,
+    "datasets_positive": 6,
+    "p_holm": 0.1475113281132282
+   },
+   {
+    "a": "E-F~proxynca",
+    "b": "E-F",
+    "status": "done",
+    "mean_diff": 1.6110923034659994,
+    "ci_t": [
+     -0.15372288210685525,
+     3.375907489038854
+    ],
+    "p": 0.06583173002017363,
+    "datasets_positive": 5,
+    "p_holm": 0.32915865010086814
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "H-F",
+    "status": "done",
+    "mean_diff": 2.508087177578695,
+    "ci_t": [
+     0.9097740570444599,
+     4.106400298112931
+    ],
+    "p": 0.0099838445851588,
+    "datasets_positive": 6,
+    "p_holm": 0.099838445851588
+   },
+   {
+    "a": "H-F~proxynca",
+    "b": "H-F",
+    "status": "done",
+    "mean_diff": -17.68856991305632,
+    "ci_t": [
+     -22.382259902713564,
+     -12.994879923399075
+    ],
+    "p": 0.00019902535905914827,
+    "datasets_positive": 0,
+    "p_holm": 0.004776608617419558
+   },
+   {
+    "a": "S-T~infonce",
+    "b": "S-T",
+    "status": "done",
+    "mean_diff": 2.659874913513348,
+    "ci_t": [
+     1.5669016021306794,
+     3.7528482248960167
+    ],
+    "p": 0.0015303055927435108,
+    "datasets_positive": 6,
+    "p_holm": 0.033666723040357234
+   },
+   {
+    "a": "S-T~proxynca",
+    "b": "S-T",
+    "status": "done",
+    "mean_diff": 2.956985697448889,
+    "ci_t": [
+     1.6908081525769452,
+     4.223163242320832
+    ],
+    "p": 0.0018416767211247595,
+    "datasets_positive": 6,
+    "p_holm": 0.03867521114361995
+   },
+   {
+    "a": "E-T~infonce",
+    "b": "E-T",
+    "status": "done",
+    "mean_diff": 2.329218040602009,
+    "ci_t": [
+     1.0115444686945723,
+     3.6468916125094455
+    ],
+    "p": 0.006146418061480513,
+    "datasets_positive": 6,
+    "p_holm": 0.0921962709222077
+   },
+   {
+    "a": "E-T~proxynca",
+    "b": "E-T",
+    "status": "done",
+    "mean_diff": 1.3188300010362075,
+    "ci_t": [
+     -0.21443487476963763,
+     2.8520948768420524
+    ],
+    "p": 0.07799911217028309,
+    "datasets_positive": 5,
+    "p_holm": 0.32915865010086814
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "H-T",
+    "status": "done",
+    "mean_diff": 1.1467606194137996,
+    "ci_t": [
+     0.1639448155978933,
+     2.1295764232297056
+    ],
+    "p": 0.03012056004774549,
+    "datasets_positive": 5,
+    "p_holm": 0.21084392033421842
+   },
+   {
+    "a": "H-T~proxynca",
+    "b": "H-T",
+    "status": "done",
+    "mean_diff": -0.17389170182956012,
+    "ci_t": [
+     -1.5097634322771112,
+     1.161980028617991
+    ],
+    "p": 0.7514957665798986,
+    "datasets_positive": 2,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "S2_tau_best_datasetunit": {
+  "rows": [
+   {
+    "a": "S-G~infonce%0.1",
+    "b": "S-G%0.05",
+    "status": "done",
+    "mean_diff": 2.5285611341011105,
+    "ci_t": [
+     0.9044758744599353,
+     4.152646393742286
+    ],
+    "p": 0.010301155588089445,
+    "datasets_positive": 6,
+    "p_holm": 0.010301155588089445
+   }
+  ]
+ },
+ "S3_geometry_1shot": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "H-G",
+    "b": "E-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.31368206576245683,
+    "ci": [
+     -0.4225407889478791,
+     0.9974488692232042
+    ],
+    "p": 0.15404510498046875,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.587,
+     "slovo": 0.483,
+     "include": 0.868,
+     "lsa64": 0.443,
+     "wlpsl": -0.204,
+     "ssl": -0.295
+    },
+    "p_holm": 0.9242706298828125,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-G",
+    "b": "S-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.029346853802993265,
+    "ci": [
+     -0.9131798962551194,
+     0.8804499384060281
+    ],
+    "p": 0.932281494140625,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -0.102,
+     "slovo": 0.234,
+     "include": -0.041,
+     "lsa64": 0.214,
+     "wlpsl": 0.086,
+     "ssl": -0.214
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-G",
+    "b": "S-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.28433521195946354,
+    "ci": [
+     -1.202408085194378,
+     0.3585882762445911
+    ],
+    "p": 0.30379486083984375,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.689,
+     "slovo": -0.25,
+     "include": -0.909,
+     "lsa64": -0.229,
+     "wlpsl": 0.29,
+     "ssl": 0.08
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P",
+    "b": "E-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.3398980976084059,
+    "ci": [
+     -1.4980252963640128,
+     1.9237001167824037
+    ],
+    "p": 0.4171142578125,
+    "datasets_positive": 5,
+    "per_dataset": {
+     "autsl": 0.807,
+     "slovo": 0.629,
+     "include": 0.667,
+     "lsa64": 0.448,
+     "wlpsl": -1.355,
+     "ssl": 0.844
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P",
+    "b": "S-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.6735105594971521,
+    "ci": [
+     -0.8539552666458847,
+     1.8672503438271033
+    ],
+    "p": 0.030364990234375,
+    "datasets_positive": 5,
+    "per_dataset": {
+     "autsl": 0.544,
+     "slovo": 0.984,
+     "include": 0.614,
+     "lsa64": 2.031,
+     "wlpsl": -1.075,
+     "ssl": 0.942
+    },
+    "p_holm": 0.242919921875,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-P",
+    "b": "S-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.33361246188874616,
+    "ci": [
+     -0.7661071109448091,
+     1.3904470539427467
+    ],
+    "p": 0.49507904052734375,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": -0.263,
+     "slovo": 0.356,
+     "include": -0.053,
+     "lsa64": 1.583,
+     "wlpsl": 0.28,
+     "ssl": 0.098
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-F",
+    "b": "E-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.133065149877365,
+    "ci": [
+     0.37106355778310274,
+     2.0736437403458097
+    ],
+    "p": 0.00025177001953125,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 1.575,
+     "slovo": 1.525,
+     "include": 1.778,
+     "lsa64": 0.495,
+     "wlpsl": 0.452,
+     "ssl": 0.974
+    },
+    "p_holm": 0.00276947021484375,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F",
+    "b": "S-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.8127957920223747,
+    "ci": [
+     1.185322993355175,
+     2.5238602211459416
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 1.951,
+     "slovo": 1.187,
+     "include": 1.874,
+     "lsa64": 2.281,
+     "wlpsl": 2.645,
+     "ssl": 0.938
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F",
+    "b": "S-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.6797306421450098,
+    "ci": [
+     -0.1890075119500557,
+     1.5851520296892854
+    ],
+    "p": 0.0897674560546875,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.376,
+     "slovo": -0.338,
+     "include": 0.096,
+     "lsa64": 1.786,
+     "wlpsl": 2.194,
+     "ssl": -0.036
+    },
+    "p_holm": 0.6283721923828125,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T",
+    "b": "E-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.33370049360438575,
+    "ci": [
+     -2.196529853998706,
+     0.9234711297520294
+    ],
+    "p": 0.6396942138671875,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": 0.538,
+     "slovo": -0.356,
+     "include": -0.476,
+     "lsa64": -1.083,
+     "wlpsl": -0.634,
+     "ssl": 0.008
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T",
+    "b": "S-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.8392088012372605,
+    "ci": [
+     -0.24966012282512415,
+     1.8032141980855887
+    ],
+    "p": 0.00336456298828125,
+    "datasets_positive": 5,
+    "per_dataset": {
+     "autsl": 1.078,
+     "slovo": 0.63,
+     "include": 1.245,
+     "lsa64": 1.729,
+     "wlpsl": -0.022,
+     "ssl": 0.375
+    },
+    "p_holm": 0.0336456298828125,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-T",
+    "b": "S-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.1729092948416462,
+    "ci": [
+     -0.16546235621881897,
+     2.8410979177746083
+    ],
+    "p": 0.0076904296875,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 0.54,
+     "slovo": 0.985,
+     "include": 1.721,
+     "lsa64": 2.812,
+     "wlpsl": 0.613,
+     "ssl": 0.366
+    },
+    "p_holm": 0.0692138671875,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S3_geometry_infonce_1shot": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "H-G~infonce",
+    "b": "E-G~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.4337924832376905,
+    "ci": [
+     -1.1119438403038002,
+     0.3195228173706224
+    ],
+    "p": 0.1083831787109375,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -0.177,
+     "slovo": -0.111,
+     "include": 0.904,
+     "lsa64": -1.438,
+     "wlpsl": -1.043,
+     "ssl": -0.738
+    },
+    "p_holm": 0.39495849609375,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.9417435225803727,
+    "ci": [
+     -2.0764077043993514,
+     0.04449928789155777
+    ],
+    "p": 0.0055999755859375,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -1.015,
+     "slovo": 0.272,
+     "include": -0.714,
+     "lsa64": -1.333,
+     "wlpsl": -2.14,
+     "ssl": -0.72
+    },
+    "p_holm": 0.0391998291015625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.5079510393426823,
+    "ci": [
+     -1.8476251043761895,
+     0.62182603326796
+    ],
+    "p": 0.24620819091796875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -0.838,
+     "slovo": 0.383,
+     "include": -1.618,
+     "lsa64": 0.104,
+     "wlpsl": -1.097,
+     "ssl": 0.018
+    },
+    "p_holm": 0.39495849609375,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "E-P~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.759816692796696,
+    "ci": [
+     -0.11901500212274681,
+     1.4267920352121979
+    ],
+    "p": 0.0065765380859375,
+    "datasets_positive": 5,
+    "per_dataset": {
+     "autsl": 1.217,
+     "slovo": 0.504,
+     "include": 1.351,
+     "lsa64": 1.219,
+     "wlpsl": -0.763,
+     "ssl": 1.031
+    },
+    "p_holm": 0.039459228515625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.2488046757706164,
+    "ci": [
+     0.4800746765823566,
+     1.957006991542857
+    ],
+    "p": 0.00019073486328125,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 1.14,
+     "slovo": 1.71,
+     "include": 1.464,
+     "lsa64": 1.146,
+     "wlpsl": 1.204,
+     "ssl": 0.828
+    },
+    "p_holm": 0.00171661376953125,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.4889879829739204,
+    "ci": [
+     -0.4854874639839204,
+     1.4120675566513654
+    ],
+    "p": 0.14151763916015625,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -0.077,
+     "slovo": 1.206,
+     "include": 0.113,
+     "lsa64": -0.073,
+     "wlpsl": 1.968,
+     "ssl": -0.203
+    },
+    "p_holm": 0.39495849609375,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "E-F~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.7544605233453443,
+    "ci": [
+     1.1763224220301736,
+     2.2920278486876957
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 2.15,
+     "slovo": 2.353,
+     "include": 2.074,
+     "lsa64": 1.198,
+     "wlpsl": 1.409,
+     "ssl": 1.343
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.9577818740385832,
+    "ci": [
+     0.23669376136835593,
+     1.776813500766605
+    ],
+    "p": 0.00157928466796875,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 0.491,
+     "slovo": 0.784,
+     "include": 0.426,
+     "lsa64": 1.719,
+     "wlpsl": 1.957,
+     "ssl": 0.37
+    },
+    "p_holm": 0.01263427734375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.796678649306761,
+    "ci": [
+     -1.800392099186355,
+     0.11049901399399072
+    ],
+    "p": 0.0431671142578125,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -1.659,
+     "slovo": -1.569,
+     "include": -1.649,
+     "lsa64": 0.521,
+     "wlpsl": 0.548,
+     "ssl": -0.973
+    },
+    "p_holm": 0.2158355712890625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "E-T~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -3.7325586407890023,
+    "ci": [
+     -4.759227187477923,
+     -2.692371134901871
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 0,
+    "per_dataset": {
+     "autsl": -3.763,
+     "slovo": -5.536,
+     "include": -4.414,
+     "lsa64": -3.078,
+     "wlpsl": -2.118,
+     "ssl": -3.486
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "b > a"
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -3.2943534137057005,
+    "ci": [
+     -4.1774151987845345,
+     -1.831707046192972
+    ],
+    "p": 5.340576171875e-05,
+    "datasets_positive": 0,
+    "per_dataset": {
+     "autsl": -3.497,
+     "slovo": -4.337,
+     "include": -4.341,
+     "lsa64": -3.198,
+     "wlpsl": -0.731,
+     "ssl": -3.662
+    },
+    "p_holm": 0.0005340576171875,
+    "claim": "b > a"
+   },
+   {
+    "a": "E-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.43820522708330145,
+    "ci": [
+     -0.26465345436149296,
+     1.1343459041548674
+    ],
+    "p": 0.0987396240234375,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.265,
+     "slovo": 1.199,
+     "include": 0.073,
+     "lsa64": -0.12,
+     "wlpsl": 1.387,
+     "ssl": -0.176
+    },
+    "p_holm": 0.39495849609375,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S3_loss_1shot": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "S-G~infonce",
+    "b": "S-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 3.0940863659803903,
+    "ci": [
+     2.061691669811083,
+     4.326559724008876
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 2.487,
+     "slovo": 4.205,
+     "include": 3.665,
+     "lsa64": 1.688,
+     "wlpsl": 4.054,
+     "ssl": 2.466
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-G~proxynca",
+    "b": "S-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.8124651575741428,
+    "ci": [
+     0.18064649904775376,
+     3.319265745192313
+    ],
+    "p": 0.00193023681640625,
+    "datasets_positive": 5,
+    "per_dataset": {
+     "autsl": -0.751,
+     "slovo": 3.344,
+     "include": 4.267,
+     "lsa64": 1.349,
+     "wlpsl": 1.968,
+     "ssl": 0.698
+    },
+    "p_holm": 0.01737213134765625,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G~infonce",
+    "b": "E-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 2.870470538597172,
+    "ci": [
+     2.1276295191378356,
+     3.760257379358597
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 2.338,
+     "slovo": 4.837,
+     "include": 2.956,
+     "lsa64": 2.021,
+     "wlpsl": 2.667,
+     "ssl": 2.404
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G~proxynca",
+    "b": "E-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.8871557714177891,
+    "ci": [
+     0.6459679129935874,
+     3.3336451164984426
+    ],
+    "p": 3.814697265625e-05,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 0.313,
+     "slovo": 2.538,
+     "include": 4.35,
+     "lsa64": 1.901,
+     "wlpsl": 1.656,
+     "ssl": 0.566
+    },
+    "p_holm": 0.000457763671875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G~infonce",
+    "b": "H-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 2.1229959895970243,
+    "ci": [
+     0.9809369212835884,
+     3.2691690430139237
+    ],
+    "p": 3.814697265625e-05,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 1.574,
+     "slovo": 4.243,
+     "include": 2.992,
+     "lsa64": 0.141,
+     "wlpsl": 1.828,
+     "ssl": 1.96
+    },
+    "p_holm": 0.000457763671875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G~proxynca",
+    "b": "H-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -5.298447023267603,
+    "ci": [
+     -9.96540913148753,
+     -0.3457716090115682
+    ],
+    "p": 0.00400543212890625,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -1.35,
+     "slovo": -8.772,
+     "include": 2.24,
+     "lsa64": -9.589,
+     "wlpsl": -0.645,
+     "ssl": -13.675
+    },
+    "p_holm": 0.02803802490234375,
+    "claim": "b > a"
+   },
+   {
+    "a": "S-P~infonce",
+    "b": "S-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 3.4646435997472262,
+    "ci": [
+     2.8683133014040916,
+     4.286565192477574
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 3.013,
+     "slovo": 4.064,
+     "include": 4.509,
+     "lsa64": 3.083,
+     "wlpsl": 3.118,
+     "ssl": 3.0
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-P~proxynca",
+    "b": "S-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.3866727474633695,
+    "ci": [
+     -1.7576775162621412,
+     4.351149860148465
+    ],
+    "p": 0.22875213623046875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -0.571,
+     "slovo": -4.374,
+     "include": 6.033,
+     "lsa64": 3.719,
+     "wlpsl": 3.871,
+     "ssl": -0.358
+    },
+    "p_holm": 0.915008544921875,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-P~infonce",
+    "b": "E-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 3.6200191208324006,
+    "ci": [
+     2.210267388701537,
+     4.849563187322953
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 3.199,
+     "slovo": 4.914,
+     "include": 4.674,
+     "lsa64": 1.427,
+     "wlpsl": 4.806,
+     "ssl": 2.699
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-P~proxynca",
+    "b": "E-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.3609116086843215,
+    "ci": [
+     -2.4569666466937,
+     3.2774940222178284
+    ],
+    "p": 0.83172607421875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -1.736,
+     "slovo": -4.228,
+     "include": 4.872,
+     "lsa64": 0.375,
+     "wlpsl": 3.344,
+     "ssl": -0.462
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P~infonce",
+    "b": "H-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 4.03993771602069,
+    "ci": [
+     2.824419951998739,
+     5.3281925725125205
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 3.609,
+     "slovo": 4.79,
+     "include": 5.359,
+     "lsa64": 2.198,
+     "wlpsl": 5.398,
+     "ssl": 2.886
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-P~proxynca",
+    "b": "H-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -4.605696759816821,
+    "ci": [
+     -8.11252321523692,
+     -1.0512686393957829
+    ],
+    "p": 0.00193023681640625,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -4.134,
+     "slovo": -7.683,
+     "include": 1.791,
+     "lsa64": -7.474,
+     "wlpsl": 0.075,
+     "ssl": -10.21
+    },
+    "p_holm": 0.01737213134765625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "S-F~infonce",
+    "b": "S-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 4.005828322103714,
+    "ci": [
+     2.8555346642904276,
+     5.264955847368918
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 4.091,
+     "slovo": 4.838,
+     "include": 5.355,
+     "lsa64": 2.432,
+     "wlpsl": 4.645,
+     "ssl": 2.673
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-F~proxynca",
+    "b": "S-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 3.088772137995009,
+    "ci": [
+     1.5732321365400095,
+     4.687490798180318
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 0.727,
+     "slovo": 3.941,
+     "include": 5.238,
+     "lsa64": 3.344,
+     "wlpsl": 4.258,
+     "ssl": 1.025
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F~infonce",
+    "b": "E-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 2.529419030651942,
+    "ci": [
+     1.4635900534666637,
+     3.7602315955371592
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 2.056,
+     "slovo": 3.607,
+     "include": 3.61,
+     "lsa64": 1.167,
+     "wlpsl": 3.0,
+     "ssl": 1.737
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F~proxynca",
+    "b": "E-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.784849409482854,
+    "ci": [
+     -0.017030339108133872,
+     3.8883279787307226
+    ],
+    "p": 0.00896453857421875,
+    "datasets_positive": 5,
+    "per_dataset": {
+     "autsl": 0.717,
+     "slovo": 4.375,
+     "include": 4.503,
+     "lsa64": 1.286,
+     "wlpsl": -0.978,
+     "ssl": 0.806
+    },
+    "p_holm": 0.0537872314453125,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-F~infonce",
+    "b": "H-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 3.1508144041199215,
+    "ci": [
+     2.2173547355798053,
+     4.0909816698019545
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 2.631,
+     "slovo": 4.435,
+     "include": 3.906,
+     "lsa64": 1.87,
+     "wlpsl": 3.957,
+     "ssl": 2.106
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F~proxynca",
+    "b": "H-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -24.994867366939467,
+    "ci": [
+     -28.425557243736005,
+     -23.003809250188507
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 0,
+    "per_dataset": {
+     "autsl": -22.052,
+     "slovo": -23.044,
+     "include": -24.022,
+     "lsa64": -28.562,
+     "wlpsl": -28.204,
+     "ssl": -24.085
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "b > a"
+   },
+   {
+    "a": "S-T~infonce",
+    "b": "S-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 3.526118974528543,
+    "ci": [
+     2.8824088632469453,
+     4.2280919878885825
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 3.274,
+     "slovo": 3.875,
+     "include": 4.753,
+     "lsa64": 3.557,
+     "wlpsl": 2.731,
+     "ssl": 2.966
+    },
+    "p_holm": 0.00018310546875,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-T~proxynca",
+    "b": "S-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.420498477424636,
+    "ci": [
+     -1.63537940336853,
+     4.319561743170084
+    ],
+    "p": 0.22875213623046875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -0.251,
+     "slovo": -4.404,
+     "include": 6.041,
+     "lsa64": 3.729,
+     "wlpsl": 3.849,
+     "ssl": -0.442
+    },
+    "p_holm": 0.915008544921875,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-T~infonce",
+    "b": "E-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 2.791414906770198,
+    "ci": [
+     1.0655430456739106,
+     4.413825760644179
+    ],
+    "p": 2.288818359375e-05,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 3.0,
+     "slovo": 4.089,
+     "include": 3.105,
+     "lsa64": 0.625,
+     "wlpsl": 3.505,
+     "ssl": 2.424
+    },
+    "p_holm": 0.00029754638671875,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-T~proxynca",
+    "b": "E-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.34057412753497096,
+    "ci": [
+     -3.3194803817572955,
+     2.7292529163356956
+    ],
+    "p": 0.5798416137695312,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -2.052,
+     "slovo": -5.056,
+     "include": 3.377,
+     "lsa64": -0.646,
+     "wlpsl": 3.011,
+     "ssl": -0.678
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T~infonce",
+    "b": "H-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.6074432404144178,
+    "ci": [
+     -1.6560204647611816,
+     1.0701491185081693
+    ],
+    "p": 0.0138702392578125,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -1.301,
+     "slovo": -1.091,
+     "include": -0.833,
+     "lsa64": -1.37,
+     "wlpsl": 2.022,
+     "ssl": -1.071
+    },
+    "p_holm": 0.0693511962890625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T~proxynca",
+    "b": "H-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -3.402107355449886,
+    "ci": [
+     -4.7585227776959504,
+     -1.5652643010813694
+    ],
+    "p": 5.340576171875e-05,
+    "datasets_positive": 0,
+    "per_dataset": {
+     "autsl": -4.872,
+     "slovo": -4.768,
+     "include": -1.762,
+     "lsa64": -3.651,
+     "wlpsl": -0.462,
+     "ssl": -4.898
+    },
+    "p_holm": 0.0005340576171875,
+    "claim": "b > a"
+   }
+  ]
+ },
+ "S3_geometry_1shot_4targets": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "H-G",
+    "b": "E-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.5952527583957353,
+    "ci": [
+     -0.004698136487405691,
+     1.1540480769230754
+    ],
+    "p": 0.01220703125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.587,
+     "slovo": 0.483,
+     "include": 0.868,
+     "lsa64": 0.443
+    },
+    "p_holm": 0.09765625,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-G",
+    "b": "S-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.07610319520081887,
+    "ci": [
+     -1.0837447455752223,
+     0.9557477876106238
+    ],
+    "p": 0.90966796875,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.102,
+     "slovo": 0.234,
+     "include": -0.041,
+     "lsa64": 0.214
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-G",
+    "b": "S-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.5191495631949165,
+    "ci": [
+     -1.6174952915815755,
+     0.4252860576923041
+    ],
+    "p": 0.1513671875,
+    "datasets_positive": 0,
+    "per_dataset": {
+     "autsl": -0.689,
+     "slovo": -0.25,
+     "include": -0.909,
+     "lsa64": -0.229
+    },
+    "p_holm": 0.908203125,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P",
+    "b": "E-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.6375086651917391,
+    "ci": [
+     -1.3206419332879502,
+     2.245713141025641
+    ],
+    "p": 0.26611328125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.807,
+     "slovo": 0.629,
+     "include": 0.667,
+     "lsa64": 0.448
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P",
+    "b": "S-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.0434834212616284,
+    "ci": [
+     0.3849387905604704,
+     2.0047476032448355
+    ],
+    "p": 0.00146484375,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.544,
+     "slovo": 0.984,
+     "include": 0.614,
+     "lsa64": 2.031
+    },
+    "p_holm": 0.0146484375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-P",
+    "b": "S-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.40597475606988925,
+    "ci": [
+     -1.2392960063535223,
+     1.8831330128205124
+    ],
+    "p": 0.5185546875,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.263,
+     "slovo": 0.356,
+     "include": -0.053,
+     "lsa64": 1.583
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-F",
+    "b": "E-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.343304508452464,
+    "ci": [
+     0.205032420013616,
+     2.4587948717948778
+    ],
+    "p": 0.00341796875,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.575,
+     "slovo": 1.525,
+     "include": 1.778,
+     "lsa64": 0.495
+    },
+    "p_holm": 0.03076171875,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F",
+    "b": "S-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.823484101996825,
+    "ci": [
+     1.1094898740639945,
+     2.7123998397435902
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.951,
+     "slovo": 1.187,
+     "include": 1.874,
+     "lsa64": 2.281
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F",
+    "b": "S-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.4801795935443612,
+    "ci": [
+     -0.45439743589744097,
+     1.433870298672567
+    ],
+    "p": 0.423828125,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": 0.376,
+     "slovo": -0.338,
+     "include": 0.096,
+     "lsa64": 1.786
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T",
+    "b": "E-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.34407323576129184,
+    "ci": [
+     -2.21176714601771,
+     0.975605400499204
+    ],
+    "p": 0.7333984375,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": 0.538,
+     "slovo": -0.356,
+     "include": -0.476,
+     "lsa64": -1.083
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T",
+    "b": "S-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.170469054912641,
+    "ci": [
+     0.4003303834808302,
+     1.9402583102875923
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.078,
+     "slovo": 0.63,
+     "include": 1.245,
+     "lsa64": 1.729
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-T",
+    "b": "S-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 1.5145422906739328,
+    "ci": [
+     -0.32446851599726756,
+     3.621693647889728
+    ],
+    "p": 0.02099609375,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 0.54,
+     "slovo": 0.985,
+     "include": 1.721,
+     "lsa64": 2.812
+    },
+    "p_holm": 0.14697265625,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S4_global_holm": {
+  "n_tests": 89,
+  "rows": [
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-all",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-hands",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "untrained",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-isa",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-all",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-hands",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "untrained",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-isa",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 7.62939453125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-G",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.32472991943359375,
+    "p_holm_family": 1.0,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-G",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.0182342529296875,
+    "p_holm_family": 0.182342529296875,
+    "p_holm_global": 0.58349609375,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-G",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.4171142578125,
+    "p_holm_family": 1.0,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-P",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.7583123742610346,
+    "p_holm_family": 1.0,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-P",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.02367401123046875,
+    "p_holm_family": 0.182342529296875,
+    "p_holm_global": 0.662872314453125,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-P",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.02081298828125,
+    "p_holm_family": 0.182342529296875,
+    "p_holm_global": 0.6243896484375,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-F",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.02168170376271011,
+    "p_holm_family": 0.182342529296875,
+    "p_holm_global": 0.6287694091185932,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-F",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 5.340576171875e-05,
+    "p_holm_family": 0.000640869140625,
+    "p_holm_global": 0.00315093994140625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-F",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.02684783935546875,
+    "p_holm_family": 0.182342529296875,
+    "p_holm_global": 0.7248916625976562,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-T",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.6705245971679688,
+    "p_holm_family": 1.0,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-T",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.0138702392578125,
+    "p_holm_family": 0.1525726318359375,
+    "p_holm_global": 0.4577178955078125,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-T",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.0182342529296875,
+    "p_holm_family": 0.182342529296875,
+    "p_holm_global": 0.58349609375,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "S-P",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.30379486083984375,
+    "p_holm_family": 0.785552978515625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "S-F",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.0431671142578125,
+    "p_holm_family": 0.259002685546875,
+    "p_holm_global": 0.9928436279296875,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "S-T",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.19638824462890625,
+    "p_holm_family": 0.785552978515625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "E-P",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.11870574951171875,
+    "p_holm_family": 0.5935287475585938,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "E-F",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-05,
+    "p_holm_family": 0.0006866455078125,
+    "p_holm_global": 0.0042724609375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "E-T",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.01203155517578125,
+    "p_holm_family": 0.08422088623046875,
+    "p_holm_global": 0.4090728759765625,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "H-P",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.3811632511856291,
+    "p_holm_family": 0.785552978515625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "H-F",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.00041961669921875,
+    "p_holm_family": 0.00335693359375,
+    "p_holm_global": 0.0201416015625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "H-T",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.22875213623046875,
+    "p_holm_family": 0.785552978515625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "S-P@8",
+    "b": "S-G@24",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 6.866455078125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "capacity/primary",
+    "a": "S-P@32",
+    "b": "S-G@96",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.02684783935546875,
+    "p_holm_family": 0.107391357421875,
+    "p_holm_global": 0.7248916625976562,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "S-P@128",
+    "b": "S-G@384",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.24613691576742636,
+    "p_holm_family": 0.24613691576742636,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "E-P@8",
+    "b": "E-G@24",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "p": 3.814697265625e-05,
+    "p_holm_family": 0.00030517578125,
+    "p_holm_global": 0.00232696533203125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "capacity/primary",
+    "a": "E-P@32",
+    "b": "E-G@96",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.001644006329825974,
+    "p_holm_family": 0.009864037978955844,
+    "p_holm_global": 0.07069227218251688,
+    "claim_survives_global": false
+   },
+   {
+    "family": "capacity/primary",
+    "a": "E-P@128",
+    "b": "E-G@384",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0028076171875,
+    "p_holm_family": 0.0140380859375,
+    "p_holm_global": 0.117919921875,
+    "claim_survives_global": false
+   },
+   {
+    "family": "capacity/primary",
+    "a": "H-P@8",
+    "b": "H-G@24",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "p": 0.00029247830381213256,
+    "p_holm_family": 0.002047348126684928,
+    "p_holm_global": 0.015793828405855158,
+    "claim_survives_global": true
+   },
+   {
+    "family": "capacity/primary",
+    "a": "H-P@32",
+    "b": "H-G@96",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.08142852783203125,
+    "p_holm_family": 0.24428558349609375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "H-P@128",
+    "b": "H-G@384",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.0987396240234375,
+    "p_holm_family": 0.24428558349609375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-G~infonce",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-G~proxynca",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-G~infonce",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-G~proxynca",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 1.52587890625e-05,
+    "p_holm_family": 0.0001983642578125,
+    "p_holm_global": 0.000946044921875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-G~infonce",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 5.340576171875e-05,
+    "p_holm_family": 0.000640869140625,
+    "p_holm_global": 0.00315093994140625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-G~proxynca",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.0055999755859375,
+    "p_holm_family": 0.0279998779296875,
+    "p_holm_global": 0.212799072265625,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-P~infonce",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-P~proxynca",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-P~infonce",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 5.340576171875e-05,
+    "p_holm_family": 0.000640869140625,
+    "p_holm_global": 0.00315093994140625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-P~proxynca",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.00041961669921875,
+    "p_holm_family": 0.00293731689453125,
+    "p_holm_global": 0.0201416015625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-P~infonce",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-P~proxynca",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.7987060546875,
+    "p_holm_family": 0.834228515625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-F~infonce",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-F~proxynca",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-F~infonce",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0002930525201924893,
+    "p_holm_family": 0.0029305252019248933,
+    "p_holm_global": 0.015793828405855158,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-F~proxynca",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0065765380859375,
+    "p_holm_family": 0.0279998779296875,
+    "p_holm_global": 0.2433319091796875,
+    "claim_survives_global": false
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-F~infonce",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0003515325685074632,
+    "p_holm_family": 0.0029305252019248933,
+    "p_holm_global": 0.0172250958568657,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-F~proxynca",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-T~infonce",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-T~proxynca",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 0.00018310546875,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-T~infonce",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0002930525201924893,
+    "p_holm_family": 0.0029305252019248933,
+    "p_holm_global": 0.015793828405855158,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-T~proxynca",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.007169734292803208,
+    "p_holm_family": 0.0279998779296875,
+    "p_holm_global": 0.2581104345409155,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-T~infonce",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.00041961669921875,
+    "p_holm_family": 0.00293731689453125,
+    "p_holm_global": 0.0201416015625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-T~proxynca",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.4171142578125,
+    "p_holm_family": 0.834228515625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-G~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.7583123742610346,
+    "p_holm_family": 0.9901580810546875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.49507904052734375,
+    "p_holm_family": 0.9901580810546875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.19638824462890625,
+    "p_holm_family": 0.616180419921875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-P~infonce",
+    "b": "E-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.00336456298828125,
+    "p_holm_family": 0.02691650390625,
+    "p_holm_global": 0.13794708251953125,
+    "claim_survives_global": false
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0001068115234375,
+    "p_holm_family": 0.0011749267578125,
+    "p_holm_global": 0.0058746337890625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.04827880859375,
+    "p_holm_family": 0.24139404296875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-F~infonce",
+    "b": "E-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0007126267024380472,
+    "p_holm_family": 0.006413640321942425,
+    "p_holm_global": 0.032068201609712126,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 9.1552734375e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.15404510498046875,
+    "p_holm_family": 0.616180419921875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-T~infonce",
+    "b": "E-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "p": 0.00032806396484375,
+    "p_holm_family": 0.0032806396484375,
+    "p_holm_global": 0.0164031982421875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.00896453857421875,
+    "p_holm_family": 0.06275177001953125,
+    "p_holm_global": 0.31375885009765625,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.02684783935546875,
+    "p_holm_family": 0.1610870361328125,
+    "p_holm_global": 0.7248916625976562,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "S-P~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.6705245971679688,
+    "p_holm_family": 1.0,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "S-F~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.0047454833984375,
+    "p_holm_family": 0.0237274169921875,
+    "p_holm_global": 0.1850738525390625,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "S-T~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.522613525390625,
+    "p_holm_family": 1.0,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "E-P~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.00336456298828125,
+    "p_holm_family": 0.0201873779296875,
+    "p_holm_global": 0.13794708251953125,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "E-F~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.39273834228515625,
+    "p_holm_family": 1.0,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "E-T~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.00128936767578125,
+    "p_holm_family": 0.00902557373046875,
+    "p_holm_global": 0.056732177734375,
+    "claim_survives_global": false
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "H-P~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 6.866455078125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "H-F~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 6.866455078125e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "H-T~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "p": 0.030364990234375,
+    "p_holm_family": 0.1214599609375,
+    "p_holm_global": 0.728759765625,
+    "claim_survives_global": null
+   },
+   {
+    "family": "tau/primary",
+    "a": "S-G~infonce%0.05",
+    "b": "S-G%0.05",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 0.0002930525201924893,
+    "p_holm_family": 0.0002930525201924893,
+    "p_holm_global": 0.015793828405855158,
+    "claim_survives_global": true
+   },
+   {
+    "family": "tau/primary",
+    "a": "S-G~infonce%0.1",
+    "b": "S-G%0.1",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 2.288818359375e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "tau/primary",
+    "a": "S-G~infonce%0.2",
+    "b": "S-G%0.2",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 7.62939453125e-06,
+    "p_holm_family": 2.288818359375e-05,
+    "p_holm_global": 0.00067901611328125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "tau_best/primary",
+    "a": "S-G~infonce%0.1",
+    "b": "S-G%0.05",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "p": 3.814697265625e-05,
+    "p_holm_family": 3.814697265625e-05,
+    "p_holm_global": 0.00232696533203125,
+    "claim_survives_global": true
+   }
+  ]
+ }
+}

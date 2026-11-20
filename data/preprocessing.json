@@ -1,0 +1,21 @@
+{
+ "landmarks": "MediaPipe Holistic 0.10.18 (opencv-contrib 4.11.0.86, protobuf 4.25.3, numpy 1.26.4); 2-D image-normalised coordinates converted to pixel aspect; frames converted BGR to RGB",
+ "holistic_settings": {
+  "static_image_mode": false,
+  "model_complexity": 1,
+  "smooth_landmarks": true,
+  "enable_segmentation": false,
+  "refine_face_landmarks": false,
+  "min_detection_confidence": 0.5,
+  "min_tracking_confidence": 0.5
+ },
+ "extractor": "experiments/sealed_sets_20261023/sources/historical_extractor.py, sha256 d5c5bb8d308216d795f27b468c0c22cc48d03a8ce7b96a4fe6dc231a7865267e (copied to code/extractor/); settings and versions are also recorded in every landmark archive",
+ "joints": "21 left-hand + 21 right-hand points, 13 body points (MediaPipe pose indices [0, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16])",
+ "body_visibility_threshold": 0.3,
+ "trim": "span with at least one hand detected, plus 2 frames on either side",
+ "normalisation": "centre on the clip-median shoulder midpoint, scale by the clip-median shoulder width",
+ "resampling": "T = 64 frames, nearest-frame selection",
+ "features_per_landmark": "position, position relative to the part anchor, velocity, visibility flag (7)",
+ "augmentation_training_only": "temporal crop 80-100%, horizontal mirror with hands swapped, rotation up to 15 degrees, scale 0.85-1.15, translation up to 0.1 shoulder widths",
+ "trials": "evaluate.py Population.trials, numpy default_rng(seed=0), 100 trials per protocol; indices are positions in manifests/<population>.csv"
+}

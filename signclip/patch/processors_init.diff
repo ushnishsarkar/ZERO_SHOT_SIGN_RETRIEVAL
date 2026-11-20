@@ -1,0 +1,10 @@
+--- mmpt/processors/__init__.py.orig	2026-11-16 20:30:40.153338903 +0530
++++ mmpt/processors/__init__.py	2026-11-16 20:30:40.154338898 +0530
+@@ -9,6 +9,7 @@
+ 
+ from .dsprocessor import *
+ from .dsprocessor_sign import *
++from .dsprocessor_hypret import *  # D15: hypret ASL-Citizen archives
+ 
+ try:
+     from .rawvideoprocessor import *

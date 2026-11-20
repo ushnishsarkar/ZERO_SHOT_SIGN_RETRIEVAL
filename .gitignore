@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# generated caches; only the shared trial draws are part of the repository
+cache/*
+!cache/trials/
+# data that is obtained separately (see README)
+data/landmarks/
+data/cislr/
+data/videos/
+data/fdmse300/
+external/
+FDMSE-ISL300/
+# training outputs other than the result files
+runs/**/*.pt
+runs/**/eval*/
+runs/**/log.txt
+runs/*.log
+runs/*.err
+# third-party weights and code obtained separately
+third_party/openhands_ckpt/*.pt
+third_party/openhands_ckpt/*.zip
+third_party/signclip-fairseq/

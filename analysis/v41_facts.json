@@ -1,0 +1,244 @@
+{
+ "1": {
+  "autsl": {
+   "signs": 226,
+   "signs_eligible": 226,
+   "queries_per_trial": [
+    226,
+    226.0,
+    226
+   ],
+   "gallery_clips_per_query": [
+    815,
+    875.2634955752212,
+    900
+   ],
+   "gallery_signs_per_query": [
+    225,
+    225.99942477876107,
+    226
+   ],
+   "min_positives_per_query": 4
+  },
+  "slovo": {
+   "signs": 1000,
+   "signs_eligible": 1000,
+   "queries_per_trial": [
+    1000,
+    1000.0,
+    1000
+   ],
+   "gallery_clips_per_query": [
+    3271,
+    3640.13163,
+    4000
+   ],
+   "gallery_signs_per_query": [
+    993,
+    999.00505,
+    1000
+   ],
+   "min_positives_per_query": 4
+  },
+  "include": {
+   "signs": 262,
+   "signs_eligible": 260,
+   "queries_per_trial": [
+    260,
+    260.0,
+    260
+   ],
+   "gallery_clips_per_query": [
+    729,
+    848.056,
+    1040
+   ],
+   "gallery_signs_per_query": [
+    233,
+    251.61146153846153,
+    260
+   ],
+   "min_positives_per_query": 4
+  },
+  "lsa64": {
+   "signs": 64,
+   "signs_eligible": 64,
+   "queries_per_trial": [
+    64,
+    64.0,
+    64
+   ],
+   "gallery_clips_per_query": [
+    215,
+    231.90328125,
+    254
+   ],
+   "gallery_signs_per_query": [
+    63,
+    63.99703125,
+    64
+   ],
+   "min_positives_per_query": 4
+  },
+  "wlpsl": {
+   "signs": 31,
+   "signs_eligible": 31,
+   "queries_per_trial": [
+    31,
+    31.0,
+    31
+   ],
+   "gallery_clips_per_query": [
+    124,
+    124.0,
+    124
+   ],
+   "gallery_signs_per_query": [
+    31,
+    31.0,
+    31
+   ],
+   "min_positives_per_query": 4
+  },
+  "ssl": {
+   "signs": 383,
+   "signs_eligible": 244,
+   "queries_per_trial": [
+    244,
+    244.0,
+    244
+   ],
+   "gallery_clips_per_query": [
+    976,
+    976.0,
+    976
+   ],
+   "gallery_signs_per_query": [
+    244,
+    244.0,
+    244
+   ],
+   "min_positives_per_query": 4
+  }
+ },
+ "2": {
+  "1+1-xs": {
+   "diff": -5.991847407864113,
+   "ci": [
+    -6.9479291864604384,
+    -5.10412958894961
+   ],
+   "excludes_0": true
+  },
+  "whole-xs": {
+   "diff": -4.346701953804254,
+   "ci": [
+    -5.9538547973433715,
+    -2.9415207575835365
+   ],
+   "excludes_0": true
+  }
+ },
+ "3": {
+  "bdslw60": {
+   "n": 20,
+   "mean": 25.71209189586508,
+   "classes": [
+    38,
+    60
+   ]
+  },
+  "slovo": {
+   "n": 20,
+   "mean": 18.178778718314398,
+   "classes": [
+    119,
+    120
+   ]
+  },
+  "lsa64": {
+   "n": 20,
+   "mean": 35.5703125,
+   "classes": [
+    64,
+    64
+   ]
+  },
+  "include_oh": {
+   "n": 20,
+   "mean": 11.45,
+   "classes": [
+    238,
+    243
+   ]
+  },
+  "wlasl_oh": {
+   "n": 20,
+   "mean": 9.79714095036089,
+   "classes": [
+    270,
+    297
+   ]
+  },
+  "ssl400": {
+   "n": 20,
+   "mean": 22.088056546045042,
+   "classes": [
+    102,
+    114
+   ]
+  }
+ },
+ "4": {
+  "six_target_order": [
+   "Ours: H-G separated, InfoNCE",
+   "Ours: S-G, InfoNCE",
+   "Ours: S-G, SupCon",
+   "SignCLIP method",
+   "OpenHands SL-GCN, WLASL",
+   "Angle DTW (Dong, 2026)",
+   "OpenHands ST-GCN, WLASL",
+   "Untrained encoder",
+   "nDTWpp (Jiang et al., 2025)",
+   "Raw keypoints, cosine"
+  ],
+  "fdmse_order": [
+   "Ours: H-G separated, InfoNCE",
+   "Ours: S-G, InfoNCE",
+   "Ours: S-G, SupCon",
+   "OpenHands SL-GCN, WLASL",
+   "SignCLIP method",
+   "OpenHands ST-GCN, WLASL",
+   "Angle DTW (Dong, 2026)",
+   "Untrained encoder",
+   "nDTWpp (Jiang et al., 2025)",
+   "Raw keypoints, cosine"
+  ],
+  "ours_order_same": true,
+  "full_order_same": false,
+  "six": {
+   "Raw keypoints, cosine": 19.3,
+   "nDTWpp (Jiang et al., 2025)": 20.7,
+   "Angle DTW (Dong, 2026)": 36.0,
+   "Untrained encoder": 23.0,
+   "OpenHands SL-GCN, WLASL": 39.3,
+   "OpenHands ST-GCN, WLASL": 33.7,
+   "Ours: S-G, SupCon": 59.0,
+   "Ours: S-G, InfoNCE": 62.1,
+   "Ours: H-G separated, InfoNCE": 68.0,
+   "SignCLIP method": 46.965965714519264
+  },
+  "fdmse": {
+   "Raw keypoints, cosine": 13.943333333333333,
+   "nDTWpp (Jiang et al., 2025)": 23.00666666666667,
+   "Angle DTW (Dong, 2026)": 27.05,
+   "Untrained encoder": 25.24333333333334,
+   "OpenHands SL-GCN, WLASL": 55.56000000000001,
+   "OpenHands ST-GCN, WLASL": 46.95666666666667,
+   "Ours: S-G, SupCon": 65.81444444444445,
+   "Ours: S-G, InfoNCE": 69.27222222222223,
+   "Ours: H-G separated, InfoNCE": 74.61666666666667,
+   "SignCLIP method": 55.08333333333334
+  }
+ }
+}

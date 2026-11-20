@@ -1,0 +1,3196 @@
+{
+ "S1_sep_supcon_4targets": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "S-G^X",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 4.652597914370253,
+    "ci": [
+     2.179521667447394,
+     7.078523542251325
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 3.267,
+     "slovo": 7.75,
+     "include": 6.166,
+     "lsa64": 1.427
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G^X",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.7906993345137523,
+    "ci": [
+     1.8598958333333335,
+     5.672186233239791
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.947,
+     "slovo": 5.705,
+     "include": 5.574,
+     "lsa64": 0.938
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G^X",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 4.298039179458495,
+    "ci": [
+     2.0362453558274347,
+     6.650799520579984
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 3.453,
+     "slovo": 6.978,
+     "include": 5.605,
+     "lsa64": 1.156
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-P^X",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.6989992829830532,
+    "ci": [
+     -1.5422320616681766,
+     3.5909533832241984
+    ],
+    "p": 0.85009765625,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.936,
+     "slovo": -2.057,
+     "include": 4.966,
+     "lsa64": 0.823
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-P^X",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.013520585849197056,
+    "ci": [
+     -2.9406250000000043,
+     3.534709229809794
+    ],
+    "p": 0.791015625,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -1.462,
+     "slovo": -3.687,
+     "include": 4.818,
+     "lsa64": 0.385
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P^X",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.2556572493087117,
+    "ci": [
+     -3.1363728879209543,
+     3.166604303087
+    ],
+    "p": 0.7333984375,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -1.735,
+     "slovo": -3.983,
+     "include": 4.56,
+     "lsa64": 0.135
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "S-F^X",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 4.8815465978059365,
+    "ci": [
+     2.6243220455255236,
+     7.20414094169005
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 3.714,
+     "slovo": 7.657,
+     "include": 6.478,
+     "lsa64": 1.677
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F^X",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 4.3059738519875586,
+    "ci": [
+     2.119088008505327,
+     6.4546304957904495
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 3.231,
+     "slovo": 6.182,
+     "include": 6.665,
+     "lsa64": 1.146
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F^X",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.9407460663669682,
+    "ci": [
+     1.8012466359887196,
+     5.956889704162757
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.506,
+     "slovo": 5.643,
+     "include": 6.229,
+     "lsa64": 1.385
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-T^X",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.5269551781296791,
+    "ci": [
+     -1.695306113545141,
+     3.1887902264614545
+    ],
+    "p": 0.85009765625,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.926,
+     "slovo": -2.402,
+     "include": 4.56,
+     "lsa64": 0.875
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-T^X",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.4890102042538261,
+    "ci": [
+     -3.3583690859992834,
+     2.7390895404583704
+    ],
+    "p": 0.6220703125,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -2.04,
+     "slovo": -4.152,
+     "include": 4.194,
+     "lsa64": 0.042
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T^X",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.5652573997851658,
+    "ci": [
+     -3.5585046568019636,
+     2.989454708450262
+    ],
+    "p": 0.5185546875,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -2.133,
+     "slovo": -4.522,
+     "include": 4.685,
+     "lsa64": -0.292
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S2_sep_supcon_datasetunit": {
+  "rows": [
+   {
+    "a": "S-G^X",
+    "b": "S-G",
+    "status": "done",
+    "mean_diff": 4.919113495466008,
+    "ci_t": [
+     2.357710185925585,
+     7.480516805006431
+    ],
+    "p": 0.0043342691431032514,
+    "datasets_positive": 6,
+    "p_holm": 0.03888639081865861
+   },
+   {
+    "a": "E-G^X",
+    "b": "E-G",
+    "status": "done",
+    "mean_diff": 4.095403682211502,
+    "ci_t": [
+     2.072426104817492,
+     6.118381259605512
+    ],
+    "p": 0.003455530938791128,
+    "datasets_positive": 6,
+    "p_holm": 0.038010840326702405
+   },
+   {
+    "a": "H-G^X",
+    "b": "H-G",
+    "status": "done",
+    "mean_diff": 4.627424483812384,
+    "ci_t": [
+     2.3206468715851165,
+     6.934202096039652
+    ],
+    "p": 0.0035948980534825344,
+    "datasets_positive": 6,
+    "p_holm": 0.038010840326702405
+   },
+   {
+    "a": "S-P^X",
+    "b": "S-P",
+    "status": "done",
+    "mean_diff": 1.495101998907664,
+    "ci_t": [
+     -1.3257596971343244,
+     4.3159636949496525
+    ],
+    "p": 0.23121569825487692,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "E-P^X",
+    "b": "E-P",
+    "status": "done",
+    "mean_diff": 0.8321146191898587,
+    "ci_t": [
+     -2.398286869784057,
+     4.062516108163774
+    ],
+    "p": 0.5371681206616543,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "H-P^X",
+    "b": "H-P",
+    "status": "done",
+    "mean_diff": 0.7262583093871752,
+    "ci_t": [
+     -2.7002726683514786,
+     4.152789287125829
+    ],
+    "p": 0.6092755010806328,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "S-F^X",
+    "b": "S-F",
+    "status": "done",
+    "mean_diff": 5.081098523025777,
+    "ci_t": [
+     2.7141634828727415,
+     7.448033563178813
+    ],
+    "p": 0.0026758421821192944,
+    "datasets_positive": 6,
+    "p_holm": 0.03211010618543153
+   },
+   {
+    "a": "E-F^X",
+    "b": "E-F",
+    "status": "done",
+    "mean_diff": 4.1158408622530205,
+    "ci_t": [
+     1.9499032428071703,
+     6.28177848169887
+    ],
+    "p": 0.00453412658687302,
+    "datasets_positive": 6,
+    "p_holm": 0.03888639081865861
+   },
+   {
+    "a": "H-F^X",
+    "b": "H-F",
+    "status": "done",
+    "mean_diff": 3.7526363597795442,
+    "ci_t": [
+     1.8000571254761772,
+     5.705215594082912
+    ],
+    "p": 0.004320710090962068,
+    "datasets_positive": 6,
+    "p_holm": 0.03888639081865861
+   },
+   {
+    "a": "S-T^X",
+    "b": "S-T",
+    "status": "done",
+    "mean_diff": 1.292121058612033,
+    "ci_t": [
+     -1.4616224995813611,
+     4.045864616805427
+    ],
+    "p": 0.28170373068781057,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "E-T^X",
+    "b": "E-T",
+    "status": "done",
+    "mean_diff": 0.27286671289603537,
+    "ci_t": [
+     -2.8787330748747486,
+     3.424466500666819
+    ],
+    "p": 0.8326822823669537,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "H-T^X",
+    "b": "H-T",
+    "status": "done",
+    "mean_diff": 0.5264092702775413,
+    "ci_t": [
+     -3.1950201492090433,
+     4.247838689764126
+    ],
+    "p": 0.7310120090004684,
+    "datasets_positive": 3,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "S3_sep_supcon_1shot": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "S-G^X",
+    "b": "S-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 6.368578972045395,
+    "ci": [
+     5.346121483704707,
+     7.528962437965263
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 5.867,
+     "slovo": 7.572,
+     "include": 7.019,
+     "lsa64": 4.755,
+     "wlpsl": 7.667,
+     "ssl": 5.331
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G^X",
+    "b": "E-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 4.891902086382227,
+    "ci": [
+     3.7081133563762148,
+     6.473589138491793
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 5.329,
+     "slovo": 5.44,
+     "include": 7.467,
+     "lsa64": 3.745,
+     "wlpsl": 3.925,
+     "ssl": 3.447
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G^X",
+    "b": "H-G",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 6.768819278551224,
+    "ci": [
+     5.388814107747086,
+     8.125067411083542
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 6.67,
+     "slovo": 6.838,
+     "include": 8.479,
+     "lsa64": 5.74,
+     "wlpsl": 8.237,
+     "ssl": 4.65
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-P^X",
+    "b": "S-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.2700790416969075,
+    "ci": [
+     -3.283250683145733,
+     3.5456981656285316
+    ],
+    "p": 0.7660293579101562,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": -3.171,
+     "slovo": -6.557,
+     "include": 6.822,
+     "lsa64": 0.547,
+     "wlpsl": 2.409,
+     "ssl": 1.571
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-P^X",
+    "b": "E-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.18612475008882357,
+    "ci": [
+     -4.027335623360031,
+     3.944828304364017
+    ],
+    "p": 0.83172607421875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -3.885,
+     "slovo": -7.027,
+     "include": 7.513,
+     "lsa64": -1.177,
+     "wlpsl": 2.645,
+     "ssl": 0.814
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P^X",
+    "b": "H-P",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.48742574982580184,
+    "ci": [
+     -4.318646802086354,
+     3.567352758778791
+    ],
+    "p": 0.6705245971679688,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -4.459,
+     "slovo": -7.657,
+     "include": 6.227,
+     "lsa64": -1.156,
+     "wlpsl": 4.054,
+     "ssl": 0.067
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "S-F^X",
+    "b": "S-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 7.731010398207712,
+    "ci": [
+     6.462189423942045,
+     9.193975276380932
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 7.1,
+     "slovo": 8.023,
+     "include": 9.159,
+     "lsa64": 6.526,
+     "wlpsl": 9.968,
+     "ssl": 5.61
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F^X",
+    "b": "E-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 6.841376931292011,
+    "ci": [
+     5.523165132909739,
+     8.136296449807379
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 6.968,
+     "slovo": 7.438,
+     "include": 9.097,
+     "lsa64": 5.047,
+     "wlpsl": 7.624,
+     "ssl": 4.874
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F^X",
+    "b": "H-F",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 6.325179168569345,
+    "ci": [
+     5.236287935849238,
+     7.470572198036597
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 5.768,
+     "slovo": 6.063,
+     "include": 8.317,
+     "lsa64": 5.766,
+     "wlpsl": 7.247,
+     "ssl": 4.79
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-T^X",
+    "b": "S-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.032746035138432106,
+    "ci": [
+     -3.498820511642028,
+     3.426381709348984
+    ],
+    "p": 0.932281494140625,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": -3.434,
+     "slovo": -6.791,
+     "include": 6.455,
+     "lsa64": 0.302,
+     "wlpsl": 2.409,
+     "ssl": 1.255
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-T^X",
+    "b": "E-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -1.5433842896811156,
+    "ci": [
+     -5.077084931170116,
+     2.1069417205394467
+    ],
+    "p": 0.22875213623046875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -5.049,
+     "slovo": -7.913,
+     "include": 5.092,
+     "lsa64": -2.62,
+     "wlpsl": 0.667,
+     "ssl": 0.562
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T^X",
+    "b": "H-T",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -1.1581985296656,
+    "ci": [
+     -5.1010903649751205,
+     2.732422830258349
+    ],
+    "p": 0.28372955322265625,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -5.746,
+     "slovo": -7.847,
+     "include": 5.656,
+     "lsa64": -1.505,
+     "wlpsl": 2.204,
+     "ssl": 0.289
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S1_sep_infonce_4targets": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "S-G^X~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.9353006811766007,
+    "ci": [
+     1.377679871272034,
+     4.555541341746802
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.155,
+     "slovo": 5.273,
+     "include": 3.313,
+     "lsa64": 1.0
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G^X~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.2791095976293168,
+    "ci": [
+     1.6749407853646001,
+     4.92325368778301
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.687,
+     "slovo": 5.043,
+     "include": 4.272,
+     "lsa64": 1.115
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G^X~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.7437063012177862,
+    "ci": [
+     2.0853962300111184,
+     5.389645307140633
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.843,
+     "slovo": 5.537,
+     "include": 5.2,
+     "lsa64": 1.396
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-P^X~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.24615451152806145,
+    "ci": [
+     -1.5639545272932658,
+     2.3517603557647133
+    ],
+    "p": 1.0,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -1.411,
+     "slovo": -1.615,
+     "include": 3.563,
+     "lsa64": 0.448
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-P^X~infonce",
+    "b": "E-P~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.6055368797708868,
+    "ci": [
+     -1.3255720426552007,
+     2.961846156844404
+    ],
+    "p": 0.5693359375,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.493,
+     "slovo": -1.865,
+     "include": 3.968,
+     "lsa64": 0.812
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P^X~infonce",
+    "b": "H-P~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -0.7658031507869639,
+    "ci": [
+     -3.489746838059027,
+     2.237327525724975
+    ],
+    "p": 0.4235963177660037,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -2.096,
+     "slovo": -4.298,
+     "include": 3.383,
+     "lsa64": -0.052
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "S-F^X~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.0793302101322357,
+    "ci": [
+     1.4492653567688951,
+     4.70547045525413
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.721,
+     "slovo": 5.165,
+     "include": 4.139,
+     "lsa64": 1.292
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F^X~infonce",
+    "b": "E-F~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 3.207958574808867,
+    "ci": [
+     1.615604592047615,
+     4.868606953539129
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 2.331,
+     "slovo": 5.023,
+     "include": 4.404,
+     "lsa64": 1.073
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F^X~infonce",
+    "b": "H-F~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 2.2058139569335986,
+    "ci": [
+     1.0142673401577962,
+     3.371129950109134
+    ],
+    "p": 0.00048828125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": 1.245,
+     "slovo": 3.422,
+     "include": 3.22,
+     "lsa64": 0.938
+    },
+    "p_holm": 0.005859375,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-T^X~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.03253500448794059,
+    "ci": [
+     -1.6310537047752913,
+     1.8673336646398617
+    ],
+    "p": 0.9697265625,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -1.389,
+     "slovo": -1.873,
+     "include": 2.83,
+     "lsa64": 0.562
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-T^X~infonce",
+    "b": "E-T~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": 0.5472785048598947,
+    "ci": [
+     -1.399274360378607,
+     3.090243823393486
+    ],
+    "p": 0.9697265625,
+    "datasets_positive": 2,
+    "per_dataset": {
+     "autsl": -0.976,
+     "slovo": -1.737,
+     "include": 4.256,
+     "lsa64": 0.646
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T^X~infonce",
+    "b": "H-T~infonce",
+    "protocol": "whole-xs",
+    "status": "done",
+    "mean_diff": -1.6305668921657315,
+    "ci": [
+     -4.62614583333333,
+     1.8322273542251348
+    ],
+    "p": 0.12939453125,
+    "datasets_positive": 1,
+    "per_dataset": {
+     "autsl": -3.504,
+     "slovo": -5.383,
+     "include": 3.313,
+     "lsa64": -0.948
+    },
+    "p_holm": 0.7763671875,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S2_sep_infonce_datasetunit": {
+  "rows": [
+   {
+    "a": "S-G^X~infonce",
+    "b": "S-G~infonce",
+    "status": "done",
+    "mean_diff": 3.0371104836539655,
+    "ci_t": [
+     1.4839697947476747,
+     4.590251172560256
+    ],
+    "p": 0.004012177980061562,
+    "datasets_positive": 6,
+    "p_holm": 0.029301171411673304
+   },
+   {
+    "a": "E-G^X~infonce",
+    "b": "E-G~infonce",
+    "status": "done",
+    "mean_diff": 3.366808641673337,
+    "ci_t": [
+     1.9400607437732489,
+     4.793556539573425
+    ],
+    "p": 0.001757830911049204,
+    "datasets_positive": 6,
+    "p_holm": 0.021093970932590446
+   },
+   {
+    "a": "H-G^X~infonce",
+    "b": "H-G~infonce",
+    "status": "done",
+    "mean_diff": 4.025876447832244,
+    "ci_t": [
+     2.279275784313154,
+     5.772477111351335
+    ],
+    "p": 0.0019526994181293421,
+    "datasets_positive": 6,
+    "p_holm": 0.021479693599422763
+   },
+   {
+    "a": "S-P^X~infonce",
+    "b": "S-P~infonce",
+    "status": "done",
+    "mean_diff": 0.9808126237484478,
+    "ci_t": [
+     -1.307808019840004,
+     3.2694332673368995
+    ],
+    "p": 0.32079750520248135,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "E-P^X~infonce",
+    "b": "E-P~infonce",
+    "status": "done",
+    "mean_diff": 1.2929418884737478,
+    "ci_t": [
+     -1.0232151426533407,
+     3.6090989196008363
+    ],
+    "p": 0.2107664450754174,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "H-P^X~infonce",
+    "b": "H-P~infonce",
+    "status": "done",
+    "mean_diff": -0.35758146981616484,
+    "ci_t": [
+     -3.096697038821837,
+     2.3815340991895075
+    ],
+    "p": 0.7508104122571773,
+    "datasets_positive": 3,
+    "p_holm": 1.0
+   },
+   {
+    "a": "S-F^X~infonce",
+    "b": "S-F~infonce",
+    "status": "done",
+    "mean_diff": 3.2347834657349126,
+    "ci_t": [
+     1.658722634546508,
+     4.810844296923317
+    ],
+    "p": 0.003255685712408145,
+    "datasets_positive": 6,
+    "p_holm": 0.029301171411673304
+   },
+   {
+    "a": "E-F^X~infonce",
+    "b": "E-F~infonce",
+    "status": "done",
+    "mean_diff": 3.3509688501067547,
+    "ci_t": [
+     1.8348463650072493,
+     4.86709133520626
+    ],
+    "p": 0.002353087714516674,
+    "datasets_positive": 6,
+    "p_holm": 0.02353087714516674
+   },
+   {
+    "a": "H-F^X~infonce",
+    "b": "H-F~infonce",
+    "status": "done",
+    "mean_diff": 2.2478393654503352,
+    "ci_t": [
+     1.1231139811478308,
+     3.37256474975284
+    ],
+    "p": 0.003653051770248112,
+    "datasets_positive": 6,
+    "p_holm": 0.029301171411673304
+   },
+   {
+    "a": "S-T^X~infonce",
+    "b": "S-T~infonce",
+    "status": "done",
+    "mean_diff": 0.8227090285519644,
+    "ci_t": [
+     -1.3682651680105917,
+     3.0136832251145207
+    ],
+    "p": 0.3787508353072077,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "E-T^X~infonce",
+    "b": "E-T~infonce",
+    "status": "done",
+    "mean_diff": 1.3002799642838039,
+    "ci_t": [
+     -1.1891882188118668,
+     3.7897481473794743
+    ],
+    "p": 0.23711590878985375,
+    "datasets_positive": 4,
+    "p_holm": 1.0
+   },
+   {
+    "a": "H-T^X~infonce",
+    "b": "H-T~infonce",
+    "status": "done",
+    "mean_diff": -1.139453084441178,
+    "ci_t": [
+     -4.359656129419745,
+     2.0807499605373887
+    ],
+    "p": 0.404752435299619,
+    "datasets_positive": 2,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "S3_sep_infonce_1shot": {
+  "complete": true,
+  "rows": [
+   {
+    "a": "S-G^X~infonce",
+    "b": "S-G~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 4.688415088760871,
+    "ci": [
+     3.882102493918827,
+     5.492361726542785
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 4.285,
+     "slovo": 5.734,
+     "include": 4.85,
+     "lsa64": 4.464,
+     "wlpsl": 4.677,
+     "ssl": 4.121
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-G^X~infonce",
+    "b": "E-G~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 5.409437263907502,
+    "ci": [
+     4.3562270772057445,
+     6.745802041905604
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 5.456,
+     "slovo": 5.214,
+     "include": 7.046,
+     "lsa64": 4.661,
+     "wlpsl": 6.387,
+     "ssl": 3.692
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-G^X~infonce",
+    "b": "H-G~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 6.793533893959668,
+    "ci": [
+     5.598191422610668,
+     7.855357259470406
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 6.708,
+     "slovo": 6.496,
+     "include": 7.877,
+     "lsa64": 6.62,
+     "wlpsl": 8.215,
+     "ssl": 4.845
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-P^X~infonce",
+    "b": "S-P~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.31849553398639646,
+    "ci": [
+     -4.187172884413747,
+     3.038515094509955
+    ],
+    "p": 1.0,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": -3.291,
+     "slovo": -8.253,
+     "include": 5.603,
+     "lsa64": 1.104,
+     "wlpsl": 2.226,
+     "ssl": 0.7
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-P^X~infonce",
+    "b": "E-P~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.3166032542928438,
+    "ci": [
+     -3.6594749387278176,
+     4.098985147928665
+    ],
+    "p": 0.4171142578125,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": -1.609,
+     "slovo": -8.18,
+     "include": 7.109,
+     "lsa64": 2.38,
+     "wlpsl": 0.409,
+     "ssl": 1.791
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-P^X~infonce",
+    "b": "H-P~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.5304340562093522,
+    "ci": [
+     -4.43017707471567,
+     3.0311871036669404
+    ],
+    "p": 0.8650436401367188,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -2.993,
+     "slovo": -8.816,
+     "include": 5.86,
+     "lsa64": 2.552,
+     "wlpsl": 0.72,
+     "ssl": -0.507
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "S-F^X~infonce",
+    "b": "S-F~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 5.064391969432159,
+    "ci": [
+     4.016508495007945,
+     6.5064318996415915
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 3.358,
+     "slovo": 5.215,
+     "include": 5.224,
+     "lsa64": 4.792,
+     "wlpsl": 7.258,
+     "ssl": 4.539
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "E-F^X~infonce",
+    "b": "E-F~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 5.4683657345456345,
+    "ci": [
+     4.611619847879157,
+     6.312906942121624
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 5.711,
+     "slovo": 6.294,
+     "include": 6.514,
+     "lsa64": 4.979,
+     "wlpsl": 4.817,
+     "ssl": 4.495
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "H-F^X~infonce",
+    "b": "H-F~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 4.0816648096731445,
+    "ci": [
+     3.080040615101049,
+     5.027076132555444
+    ],
+    "p": 7.62939453125e-06,
+    "datasets_positive": 6,
+    "per_dataset": {
+     "autsl": 3.556,
+     "slovo": 4.26,
+     "include": 5.791,
+     "lsa64": 3.917,
+     "wlpsl": 2.785,
+     "ssl": 4.181
+    },
+    "p_holm": 9.1552734375e-05,
+    "claim": "a > b"
+   },
+   {
+    "a": "S-T^X~infonce",
+    "b": "S-T~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.36830436591702664,
+    "ci": [
+     -4.1944144695422585,
+     2.935369425953136
+    ],
+    "p": 0.8650436401367188,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": -3.469,
+     "slovo": -8.127,
+     "include": 5.108,
+     "lsa64": 0.953,
+     "wlpsl": 2.516,
+     "ssl": 0.809
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "E-T^X~infonce",
+    "b": "E-T~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": 0.11126764744664541,
+    "ci": [
+     -3.7532156721011947,
+     3.761471203419381
+    ],
+    "p": 0.8650436401367188,
+    "datasets_positive": 4,
+    "per_dataset": {
+     "autsl": -2.462,
+     "slovo": -8.109,
+     "include": 6.754,
+     "lsa64": 2.417,
+     "wlpsl": 0.215,
+     "ssl": 1.853
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   },
+   {
+    "a": "H-T^X~infonce",
+    "b": "H-T~infonce",
+    "protocol": "1+1-xs",
+    "status": "done",
+    "mean_diff": -0.21329414264852253,
+    "ci": [
+     -3.272784509854644,
+     3.2256219583060957
+    ],
+    "p": 0.6396942138671875,
+    "datasets_positive": 3,
+    "per_dataset": {
+     "autsl": -2.252,
+     "slovo": -5.559,
+     "include": 7.081,
+     "lsa64": 1.208,
+     "wlpsl": -2.742,
+     "ssl": 0.984
+    },
+    "p_holm": 1.0,
+    "claim": "inconclusive"
+   }
+  ]
+ },
+ "S4_global_holm_all": {
+  "n_tests": 163,
+  "rows": [
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-all",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 39.738200775765755,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-hands",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 36.76376694059732,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "untrained",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 36.03462159445522,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 38.3173005350445,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-isa",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 22.975330695724207,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-all",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 43.04087007635441,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "raw-hands",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 37.91773426618833,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "untrained",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 39.459751799431935,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-ndtw",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 41.748664979933125,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "transfer/primary",
+    "a": "S-G",
+    "b": "dtw-isa",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 21.67149721497649,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-G",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.38191071280510436,
+    "p": 0.32472991943359375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-G",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.7105412405556453,
+    "p": 0.0182342529296875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-G",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.32863052775054097,
+    "p": 0.4171142578125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-P",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.08607072736634909,
+    "p": 0.7583123742610346,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-P",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.6450110720655281,
+    "p": 0.02367401123046875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-P",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.7310817994318772,
+    "p": 0.02081298828125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-F",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.6612191419259711,
+    "p": 0.02168170376271011,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-F",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.4514748964470106,
+    "p": 5.340576171875e-05,
+    "p_holm_global": 0.0056610107421875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-F",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.7902557545210394,
+    "p": 0.02684783935546875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-T",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.25717152775467,
+    "p": 0.6705245971679688,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "H-T",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.5293972160918842,
+    "p": 0.0138702392578125,
+    "p_holm_global": 0.9015655517578125,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry/primary",
+    "a": "E-T",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.7865687438465542,
+    "p": 0.0182342529296875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "S-P",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.2548988822905021,
+    "p": 0.30379486083984375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "S-F",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.5210085580798065,
+    "p": 0.0431671142578125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "S-T",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.4654070495077526,
+    "p": 0.19638824462890625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "E-P",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.6573501539718384,
+    "p": 0.11870574951171875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "E-F",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.982633784850305,
+    "p": 7.62939453125e-05,
+    "p_holm_global": 0.0077056884765625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "E-T",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.9233452656037657,
+    "p": 0.01203155517578125,
+    "p_holm_global": 0.7940826416015625,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "H-P",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.1893687138003849,
+    "p": 0.3811632511856291,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "H-F",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.2619422139711718,
+    "p": 0.00041961669921875,
+    "p_holm_global": 0.03650665283203125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global/primary",
+    "a": "H-T",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.2842630250439914,
+    "p": 0.22875213623046875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "S-P@8",
+    "b": "S-G@24",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -4.043925040602289,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "capacity/primary",
+    "a": "S-P@32",
+    "b": "S-G@96",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.7975702022800905,
+    "p": 0.02684783935546875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "S-P@128",
+    "b": "S-G@384",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.27792632465003325,
+    "p": 0.24613691576742636,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "E-P@8",
+    "b": "E-G@24",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -1.9222779840489466,
+    "p": 3.814697265625e-05,
+    "p_holm_global": 0.004119873046875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "capacity/primary",
+    "a": "E-P@32",
+    "b": "E-G@96",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.003138643091875,
+    "p": 0.001644006329825974,
+    "p_holm_global": 0.1265884873966,
+    "claim_survives_global": false
+   },
+   {
+    "family": "capacity/primary",
+    "a": "E-P@128",
+    "b": "E-G@384",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.0390257578694058,
+    "p": 0.0028076171875,
+    "p_holm_global": 0.21337890625,
+    "claim_survives_global": false
+   },
+   {
+    "family": "capacity/primary",
+    "a": "H-P@8",
+    "b": "H-G@24",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -2.4058478787127613,
+    "p": 0.00029247830381213256,
+    "p_holm_global": 0.02837039546977686,
+    "claim_survives_global": true
+   },
+   {
+    "family": "capacity/primary",
+    "a": "H-P@32",
+    "b": "H-G@96",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.3627594803378192,
+    "p": 0.08142852783203125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "capacity/primary",
+    "a": "H-P@128",
+    "b": "H-G@384",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.43088142206607216,
+    "p": 0.0987396240234375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-G~infonce",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.1676343795084225,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-G~proxynca",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.6047711517792425,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-G~infonce",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.5126936684555035,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-G~proxynca",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.6715792434680625,
+    "p": 1.52587890625e-05,
+    "p_holm_global": 0.001708984375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-G~infonce",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.2720184247599553,
+    "p": 5.340576171875e-05,
+    "p_holm_global": 0.0056610107421875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-G~proxynca",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -2.863914078087639,
+    "p": 0.0055999755859375,
+    "p_holm_global": 0.3975982666015625,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-P~infonce",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.808705940529464,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-P~proxynca",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.095111937755177,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-P~infonce",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.6598389225429284,
+    "p": 5.340576171875e-05,
+    "p_holm_global": 0.0056610107421875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-P~proxynca",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.781673354586901,
+    "p": 0.00041961669921875,
+    "p_holm_global": 0.03650665283203125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-P~infonce",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.706997251374735,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-P~proxynca",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.14696411611983803,
+    "p": 0.7987060546875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-F~infonce",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.0682374012385996,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-F~proxynca",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.102160866530642,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-F~infonce",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.8374668658452207,
+    "p": 0.0002930525201924893,
+    "p_holm_global": 0.02837039546977686,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-F~proxynca",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.6110923034659994,
+    "p": 0.0065765380859375,
+    "p_holm_global": 0.460357666015625,
+    "claim_survives_global": false
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-F~infonce",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.5080871775786955,
+    "p": 0.0003515325685074632,
+    "p_holm_global": 0.03163793116567169,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-F~proxynca",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -17.68856991305632,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-T~infonce",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.659874913513348,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "S-T~proxynca",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.956985697448889,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-T~infonce",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.329218040602009,
+    "p": 0.0002930525201924893,
+    "p_holm_global": 0.02837039546977686,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "E-T~proxynca",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 1.3188300010362073,
+    "p": 0.007169734292803208,
+    "p_holm_global": 0.4947116662034214,
+    "claim_survives_global": null
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-T~infonce",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.1467606194137996,
+    "p": 0.00041961669921875,
+    "p_holm_global": 0.03650665283203125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "loss/primary",
+    "a": "H-T~proxynca",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.17389170182956015,
+    "p": 0.4171142578125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-G~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.14123546910955614,
+    "p": 0.7583123742610346,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.185074714192822,
+    "p": 0.49507904052734375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-G~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.32631018330237815,
+    "p": 0.19638824462890625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-P~infonce",
+    "b": "E-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.9610876014654575,
+    "p": 0.00336456298828125,
+    "p_holm_global": 0.2489776611328125,
+    "claim_survives_global": false
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.5433023829107992,
+    "p": 0.0001068115234375,
+    "p_holm_global": 0.01068115234375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-P~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.5822147814453417,
+    "p": 0.04827880859375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-F~infonce",
+    "b": "E-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.3318394536594458,
+    "p": 0.0007126267024380472,
+    "p_holm_global": 0.058435389599919875,
+    "claim_survives_global": false
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.8913246727871065,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-F~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.4405147808723393,
+    "p": 0.15404510498046875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-T~infonce",
+    "b": "E-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -1.4396289489428793,
+    "p": 0.00032806396484375,
+    "p_holm_global": 0.02985382080078125,
+    "claim_survives_global": true
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "H-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.9837170780076643,
+    "p": 0.00896453857421875,
+    "p_holm_global": 0.6006240844726562,
+    "claim_survives_global": null
+   },
+   {
+    "family": "geometry_infonce/primary",
+    "a": "E-T~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.4559118709352149,
+    "p": 0.02684783935546875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "S-P~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.10402955668845672,
+    "p": 0.6705245971679688,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "S-F~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.42161157980998315,
+    "p": 0.0047454833984375,
+    "p_holm_global": 0.3416748046875,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "S-T~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.04235241648732213,
+    "p": 0.522613525390625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "E-P~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.8044954080592631,
+    "p": 0.00336456298828125,
+    "p_holm_global": 0.2489776611328125,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "E-F~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.30740698224002194,
+    "p": 0.39273834228515625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "E-T~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.7398696377502709,
+    "p": 0.00128936767578125,
+    "p_holm_global": 0.10186004638671875,
+    "claim_survives_global": false
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "H-P~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.6243475404151644,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "H-F~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.4980109667899117,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "part_vs_global_infonce/primary",
+    "a": "H-T~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.8409947803021645,
+    "p": 0.030364990234375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "tau/primary",
+    "a": "S-G~infonce%0.05",
+    "b": "S-G%0.05",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.3029245213066583,
+    "p": 0.0002930525201924893,
+    "p_holm_global": 0.02837039546977686,
+    "claim_survives_global": true
+   },
+   {
+    "family": "tau/primary",
+    "a": "S-G~infonce%0.1",
+    "b": "S-G%0.1",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.1676343795084225,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "tau/primary",
+    "a": "S-G~infonce%0.2",
+    "b": "S-G%0.2",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.3525772906545246,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "tau_best/primary",
+    "a": "S-G~infonce%0.1",
+    "b": "S-G%0.05",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.5285611341011105,
+    "p": 3.814697265625e-05,
+    "p_holm_global": 0.004119873046875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-G^X",
+    "b": "E-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.9139315144059874,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-G^X",
+    "b": "S-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.41885222890202123,
+    "p": 0.007481778161526851,
+    "p_holm_global": 0.5087609149838258,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "E-G^X",
+    "b": "S-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.49507928550396624,
+    "p": 0.02081298828125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-P^X",
+    "b": "E-P^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.19192703716903262,
+    "p": 0.4171142578125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-P^X",
+    "b": "S-P^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.12383261745496041,
+    "p": 0.5798416137695312,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "E-P^X",
+    "b": "S-P^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.06809441971407221,
+    "p": 0.5798416137695312,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-F^X",
+    "b": "E-F^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.2980146394524945,
+    "p": 0.0138702392578125,
+    "p_holm_global": 0.9015655517578125,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-F^X",
+    "b": "S-F^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.12301273320077755,
+    "p": 0.4631068149666542,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "E-F^X",
+    "b": "S-F^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.175001906251717,
+    "p": 0.2645263671875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-T^X",
+    "b": "E-T^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.003628970373164009,
+    "p": 0.6705245971679688,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "H-T^X",
+    "b": "S-T^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.2363145722426078,
+    "p": 0.4171142578125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/supcon/primary",
+    "a": "E-T^X",
+    "b": "S-T^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.2326856018694438,
+    "p": 0.40743445607773554,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "S-P^X",
+    "b": "S-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -3.1691126142678425,
+    "p": 1.52587890625e-05,
+    "p_holm_global": 0.001708984375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "S-F^X",
+    "b": "S-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.6829935856395757,
+    "p": 0.0009350911193154891,
+    "p_holm_global": 0.07480728954523913,
+    "claim_survives_global": false
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "S-T^X",
+    "b": "S-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -3.1615853873462227,
+    "p": 1.52587890625e-05,
+    "p_holm_global": 0.001708984375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "E-P^X",
+    "b": "E-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -2.605938909049804,
+    "p": 5.340576171875e-05,
+    "p_holm_global": 0.0056610107421875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "E-F^X",
+    "b": "E-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 1.003070964891825,
+    "p": 0.0003515325685074632,
+    "p_holm_global": 0.03163793116567169,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "E-T^X",
+    "b": "E-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -2.8991917037117,
+    "p": 0.0001068115234375,
+    "p_holm_global": 0.01068115234375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "H-P^X",
+    "b": "H-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -3.7117974606248243,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "H-F^X",
+    "b": "H-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.387154089938332,
+    "p": 0.03849029541015625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6b_part_vs_global/supcon/primary",
+    "a": "H-T^X",
+    "b": "H-G^X",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -3.8167521884908515,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "S-G^X",
+    "b": "S-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 4.919113495466008,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "E-G^X",
+    "b": "E-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 4.095403682211501,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "H-G^X",
+    "b": "H-G",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 4.627424483812384,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "S-P^X",
+    "b": "S-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 1.4951019989076637,
+    "p": 0.03849029541015625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "E-P^X",
+    "b": "E-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.8321146191898587,
+    "p": 0.3692169189453125,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "H-P^X",
+    "b": "H-P",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.7262583093871753,
+    "p": 0.34654998779296875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "S-F^X",
+    "b": "S-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 5.081098523025777,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "E-F^X",
+    "b": "E-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 4.115840862253021,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "H-F^X",
+    "b": "H-F",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.7526363597795447,
+    "p": 0.0002930525201924893,
+    "p_holm_global": 0.02837039546977686,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "S-T^X",
+    "b": "S-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 1.2921210586120333,
+    "p": 0.04827880859375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "E-T^X",
+    "b": "E-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.27286671289603526,
+    "p": 0.6529181068049057,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/supcon/primary",
+    "a": "H-T^X",
+    "b": "H-T",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.5264092702775413,
+    "p": 0.522613525390625,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-G^X~infonce",
+    "b": "E-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.8003032752684641,
+    "p": 0.0005991194011680517,
+    "p_holm_global": 0.0497269102969483,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-G^X~infonce",
+    "b": "S-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.8036912499854567,
+    "p": 0.0003515325685074632,
+    "p_holm_global": 0.03163793116567169,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "E-G^X~infonce",
+    "b": "S-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "no practical difference",
+    "mean_diff": 0.00338797471699258,
+    "p": 0.5540338584644351,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-P^X~infonce",
+    "b": "E-P^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -0.6894357568244551,
+    "p": 0.003090081924360667,
+    "p_holm_global": 0.23175614432705005,
+    "claim_survives_global": false
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-P^X~infonce",
+    "b": "S-P^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.20490828934618655,
+    "p": 0.11277865463569872,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "E-P^X~infonce",
+    "b": "S-P^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.8943440461706417,
+    "p": 0.0005340576171875,
+    "p_holm_global": 0.04486083984375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-F^X~infonce",
+    "b": "E-F^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.22870996900302584,
+    "p": 0.09285953143064656,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-F^X~infonce",
+    "b": "S-F^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.09561942749747093,
+    "p": 0.83172607421875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "E-F^X~infonce",
+    "b": "S-F^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.32432939650049675,
+    "p": 0.0648276487855407,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-T^X~infonce",
+    "b": "E-T^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -3.879361997667861,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "H-T^X~infonce",
+    "b": "S-T^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -2.945879191000807,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6a_geometry/infonce/primary",
+    "a": "E-T^X~infonce",
+    "b": "S-T^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.9334828066670546,
+    "p": 0.00025177001953125,
+    "p_holm_global": 0.0246734619140625,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "S-P^X~infonce",
+    "b": "S-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -2.160327416593974,
+    "p": 0.00157928466796875,
+    "p_holm_global": 0.1231842041015625,
+    "claim_survives_global": false
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "S-F^X~infonce",
+    "b": "S-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 0.6192845618909304,
+    "p": 0.0008392333984375,
+    "p_holm_global": 0.0679779052734375,
+    "claim_survives_global": false
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "S-T^X~infonce",
+    "b": "S-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -2.256753871589323,
+    "p": 5.340576171875e-05,
+    "p_holm_global": 0.0056610107421875,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "E-P^X~infonce",
+    "b": "E-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -1.2693713451403252,
+    "p": 0.11870574951171875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "E-F^X~infonce",
+    "b": "E-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.29156719067344106,
+    "p": 0.0683378663632811,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "E-T^X~infonce",
+    "b": "E-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -1.3266590396392612,
+    "p": 0.0599365234375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "H-P^X~infonce",
+    "b": "H-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -2.7591103772332444,
+    "p": 0.0002930525201924893,
+    "p_holm_global": 0.02837039546977686,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "H-F^X~infonce",
+    "b": "H-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.28002611559199725,
+    "p": 0.34654998779296875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6b_part_vs_global/infonce/primary",
+    "a": "H-T^X~infonce",
+    "b": "H-G^X~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "b > a",
+    "mean_diff": -6.006324312575587,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "S-G^X~infonce",
+    "b": "S-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.0371104836539655,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "E-G^X~infonce",
+    "b": "E-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.366808641673336,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "H-G^X~infonce",
+    "b": "H-G~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 4.0258764478322435,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "S-P^X~infonce",
+    "b": "S-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.9808126237484479,
+    "p": 0.10243436499289735,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "E-P^X~infonce",
+    "b": "E-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 1.2929418884737478,
+    "p": 0.03423309326171875,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "H-P^X~infonce",
+    "b": "H-P~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -0.35758146981616473,
+    "p": 0.6874088693789095,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "S-F^X~infonce",
+    "b": "S-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.2347834657349126,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "E-F^X~infonce",
+    "b": "E-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 3.350968850106755,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "H-F^X~infonce",
+    "b": "H-F~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "a > b",
+    "mean_diff": 2.2478393654503352,
+    "p": 1.52587890625e-05,
+    "p_holm_global": 0.001708984375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "S-T^X~infonce",
+    "b": "S-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 0.8227090285519643,
+    "p": 0.1083831787109375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "E-T^X~infonce",
+    "b": "E-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": 1.3002799642838039,
+    "p": 0.04827880859375,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D6/F6c_sep_vs_joint/infonce/primary",
+    "a": "H-T^X~infonce",
+    "b": "H-T~infonce",
+    "protocol": "whole-xs",
+    "claim_family": "inconclusive",
+    "mean_diff": -1.139453084441178,
+    "p": 0.12392922503869737,
+    "p_holm_global": 1.0,
+    "claim_survives_global": null
+   },
+   {
+    "family": "D8/transfer_learned",
+    "a": "S-G",
+    "b": "oh-slgcn",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 19.684354498011604,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D8/transfer_learned",
+    "a": "S-G",
+    "b": "oh-stgcn",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 25.362973542853908,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D8/transfer_learned",
+    "a": "S-G",
+    "b": "oh-slgcn",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 20.053813507558285,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D8/transfer_learned",
+    "a": "S-G",
+    "b": "oh-stgcn",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 25.91405695803195,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D8/transfer_learned_infonce",
+    "a": "S-G~infonce",
+    "b": "oh-slgcn",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 22.778440863991992,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D8/transfer_learned_infonce",
+    "a": "S-G~infonce",
+    "b": "oh-stgcn",
+    "protocol": "1+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 28.457059908834296,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D8/transfer_learned_infonce",
+    "a": "S-G~infonce",
+    "b": "oh-slgcn",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 23.31968181593463,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   },
+   {
+    "family": "D8/transfer_learned_infonce",
+    "a": "S-G~infonce",
+    "b": "oh-stgcn",
+    "protocol": "4+1-xs",
+    "claim_family": "a > b",
+    "mean_diff": 29.17992526640829,
+    "p": 7.62939453125e-06,
+    "p_holm_global": 0.00124359130859375,
+    "claim_survives_global": true
+   }
+  ]
+ }
+}

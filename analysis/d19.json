@@ -1,0 +1,163 @@
+{
+ "targets": [
+  "slovo",
+  "include",
+  "lsa64",
+  "wlpsl",
+  "ssl"
+ ],
+ "levels": {
+  "reference, ASL-Citizen": {
+   "1+1-xs": 60.46808059033172,
+   "whole-xs": 78.14729910616413
+  },
+  "reference, AUTSL": {
+   "1+1-xs": 39.58449206453254,
+   "whole-xs": 59.97298735972733
+  },
+  "best, ASL-Citizen": {
+   "1+1-xs": 69.56714447457337,
+   "whole-xs": 85.47230491969081
+  },
+  "best, AUTSL": {
+   "1+1-xs": 55.64676069135638,
+   "whole-xs": 75.60306202493034
+  }
+ },
+ "per_target": {
+  "reference, ASL-Citizen": {
+   "1+1-xs": {
+    "slovo": 36.42,
+    "include": 59.87,
+    "lsa64": 80.69,
+    "wlpsl": 74.91,
+    "ssl": 50.45
+   },
+   "whole-xs": {
+    "slovo": 54.84,
+    "include": 75.3,
+    "lsa64": 95.56,
+    "wlpsl": 86.29,
+    "ssl": 78.74
+   }
+  },
+  "reference, AUTSL": {
+   "1+1-xs": {
+    "slovo": 15.55,
+    "include": 38.56,
+    "lsa64": 56.74,
+    "wlpsl": 60.18,
+    "ssl": 26.89
+   },
+   "whole-xs": {
+    "slovo": 27.87,
+    "include": 53.74,
+    "lsa64": 85.51,
+    "wlpsl": 77.02,
+    "ssl": 55.73
+   }
+  },
+  "best, ASL-Citizen": {
+   "1+1-xs": {
+    "slovo": 47.39,
+    "include": 70.69,
+    "lsa64": 87.66,
+    "wlpsl": 85.04,
+    "ssl": 57.04
+   },
+   "whole-xs": {
+    "slovo": 66.0,
+    "include": 84.07,
+    "lsa64": 97.56,
+    "wlpsl": 95.56,
+    "ssl": 84.17
+   }
+  },
+  "best, AUTSL": {
+   "1+1-xs": {
+    "slovo": 24.54,
+    "include": 60.21,
+    "lsa64": 75.71,
+    "wlpsl": 81.09,
+    "ssl": 36.69
+   },
+   "whole-xs": {
+    "slovo": 43.47,
+    "include": 76.69,
+    "lsa64": 95.55,
+    "wlpsl": 92.61,
+    "ssl": 69.69
+   }
+  }
+ },
+ "contrasts": {
+  "1. reference: ASL-Citizen - AUTSL source": {
+   "1+1-xs": {
+    "diff": 20.88358852579918,
+    "ci": [
+     17.7254686953608,
+     23.340235299992734
+    ],
+    "excludes_0": true
+   },
+   "whole-xs": {
+    "diff": 18.17431174643679,
+    "ci": [
+     11.859477503847431,
+     24.41646980504042
+    ],
+    "excludes_0": true
+   }
+  },
+  "2. best: ASL-Citizen - AUTSL source": {
+   "1+1-xs": {
+    "diff": 13.920383783216995,
+    "ci": [
+     8.056249483043839,
+     19.72195070821529
+    ],
+    "excludes_0": true
+   },
+   "whole-xs": {
+    "diff": 9.869242894760479,
+    "ci": [
+     3.4984729724292634,
+     17.01792423521953
+    ],
+    "excludes_0": true
+   }
+  },
+  "3. AUTSL source: best - reference": {
+   "1+1-xs": {
+    "diff": 16.062268626823844,
+    "ci": [
+     11.309496931067047,
+     20.78295078577337
+    ],
+    "excludes_0": true
+   },
+   "whole-xs": {
+    "diff": 15.630074665203031,
+    "ci": [
+     12.199547818592489,
+     19.70470812510258
+    ],
+    "excludes_0": true
+   }
+  }
+ },
+ "asl_test": {
+  "reference, ASL-Citizen": {
+   "whole-xs": 57.29435455308987
+  },
+  "reference, AUTSL": {
+   "whole-xs": 15.381034779352985
+  },
+  "best, ASL-Citizen": {
+   "whole-xs": 65.43416006395273
+  },
+  "best, AUTSL": {
+   "whole-xs": 25.669125608410997
+  }
+ }
+}

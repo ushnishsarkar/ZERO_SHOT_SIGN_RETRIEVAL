@@ -1,0 +1,59 @@
+{
+ "cpu": "Intel(R) Xeon(R) Gold 6426Y",
+ "torch": "2.5.1+cu118",
+ "load_1min_at_start": 2.4,
+ "models": {
+  "S-G_u0_s0": {
+   "arm": "S-G",
+   "loss": "supcon",
+   "part_sep": false,
+   "params_encoder": 3474176,
+   "params_head": 98433,
+   "embedding_shape": [
+    1,
+    128
+   ],
+   "bytes_per_gallery_entry": 512,
+   "encode_ms_1t": 15.721992589533329,
+   "search_ms_1t_1000": 0.026238150894641876,
+   "search_ms_1t_10000": 0.1824982464313507,
+   "search_ms_1t_100000": 3.000836819410324,
+   "encode_ms_4t": 6.864151917397976,
+   "search_ms_4t_1000": 0.02752896398305893,
+   "search_ms_4t_10000": 0.06954465061426163,
+   "search_ms_4t_100000": 0.8837506175041199
+  },
+  "H-G_u0_Linfonce_X_s0": {
+   "arm": "H-G",
+   "loss": "infonce",
+   "part_sep": true,
+   "params_encoder": 3474176,
+   "params_head": 98435,
+   "embedding_shape": [
+    1,
+    128
+   ],
+   "bytes_per_gallery_entry": 512,
+   "encode_ms_1t": 13.673626817762852,
+   "search_ms_1t_1000": 0.11195335537195206,
+   "search_ms_1t_10000": 0.7039988413453102,
+   "search_ms_1t_100000": 16.997165977954865,
+   "encode_ms_4t": 6.583023816347122,
+   "search_ms_4t_1000": 0.08869823068380356,
+   "search_ms_4t_10000": 0.30933599919080734,
+   "search_ms_4t_100000": 5.07180392742157
+  }
+ },
+ "landmarks": {
+  "videos": 20,
+  "frame_shape": [
+   1080,
+   1920,
+   3
+  ],
+  "frames_median": 93.0,
+  "ms_per_frame_median": 29.76341869125699,
+  "ms_per_clip_median": 2779.4041140004992
+ },
+ "load_1min_at_end": 6.29
+}

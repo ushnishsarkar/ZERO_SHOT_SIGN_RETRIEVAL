@@ -1,0 +1,38 @@
+{
+ "runs": {
+  "batch_composition": 9,
+  "ce": 6,
+  "clips_per_sign": 10,
+  "dim_sweep": 54,
+  "fixed_curvature": 24,
+  "frames": 18,
+  "main_grid": 264,
+  "norm_bound": 9,
+  "other": 44,
+  "part_models": 6,
+  "proxynca": 36,
+  "proxynca_lr_check": 3,
+  "signclip": 3,
+  "source": 6,
+  "tau_sweep": 12
+ },
+ "configurations": {
+  "batch_composition": 3,
+  "ce": 2,
+  "clips_per_sign": 4,
+  "dim_sweep": 18,
+  "fixed_curvature": 8,
+  "frames": 6,
+  "main_grid": 48,
+  "norm_bound": 3,
+  "other": 16,
+  "part_models": 2,
+  "proxynca": 12,
+  "proxynca_lr_check": 1,
+  "signclip": 1,
+  "source": 2,
+  "tau_sweep": 4
+ },
+ "total_runs": 504,
+ "total_configurations": 130
+}

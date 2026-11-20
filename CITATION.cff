@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Sign language retrieval in low-resource dictionary settings: code"
+type: software
+license: MIT
+authors:
+  - family-names: Sarkar
+    given-names: Ushnish
+    affiliation: "Variable Energy Cyclotron Centre, Kolkata, India"
+  - family-names: Rakesh
+    given-names: Vineet Kumar
+    affiliation: "Variable Energy Cyclotron Centre, Kolkata, India"
+  - family-names: Chattopadhyay
+    given-names: Bhaswar
+    affiliation: "Variable Energy Cyclotron Centre, Kolkata, India"
+  - family-names: Samanta
+    given-names: Tapas
+    affiliation: "Variable Energy Cyclotron Centre, Kolkata, India"
+preferred-citation:
+  type: article
+  title: "Studies on Sign Language Retrieval in Low-Resource Dictionary Settings"
+  year: 2026
+  authors:
+    - family-names: Sarkar
+      given-names: Ushnish
+    - family-names: Rakesh
+      given-names: Vineet Kumar
+    - family-names: Chattopadhyay
+      given-names: Bhaswar
+    - family-names: Samanta
+      given-names: Tapas

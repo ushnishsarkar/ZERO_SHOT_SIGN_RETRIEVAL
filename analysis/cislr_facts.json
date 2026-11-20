@@ -1,0 +1,25 @@
+{
+ "n_words": 4765,
+ "n_gallery": 4765,
+ "n_queries": 2285,
+ "queries_same_source_video": 2,
+ "npz_gallery": 4765,
+ "hdrtol_gallery": 347,
+ "npz_queries": 2285,
+ "hdrtol_queries": 75,
+ "hdrtol_overstated_frames": {
+  "min": 1,
+  "median": 6.0,
+  "max": 12
+ },
+ "verify": {
+  "runs": 23,
+  "all_ok": true,
+  "ties": 0,
+  "clean_queries": 2112,
+  "clean_minus_all_hit1": {
+   "min": 0.7423662223990455,
+   "max": 1.2581228035276197
+  }
+ }
+}

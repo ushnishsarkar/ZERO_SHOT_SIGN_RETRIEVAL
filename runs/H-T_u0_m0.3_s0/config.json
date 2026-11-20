@@ -1,0 +1,20 @@
+{
+ "arm": "H-T",
+ "seed": 0,
+ "epochs": 40,
+ "steps": 300,
+ "P": 32,
+ "K": 4,
+ "lr": 0.0003,
+ "wd": 0.05,
+ "warmup": 1000,
+ "unif": 0.0,
+ "margin": 0.3,
+ "alpha": 0.7,
+ "init_c": 1.0,
+ "workers": 8,
+ "trials": 100,
+ "out": null,
+ "resume": true,
+ "smoke": false
+}

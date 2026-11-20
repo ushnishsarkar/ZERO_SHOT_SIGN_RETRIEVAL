@@ -1,0 +1,353 @@
+{
+ "1": {
+  "autsl": {
+   "clips": 36291,
+   "signs": 226,
+   "signs_ge2": 226,
+   "signs_eligible": 226,
+   "clips_without_signer_id": 0,
+   "queries_per_trial": [
+    226,
+    226.0,
+    226
+   ],
+   "gallery_per_query": [
+    198,
+    218.80446902654867,
+    226
+   ],
+   "min_positives_per_query": 1,
+   "whole_xs_queries": 36291,
+   "whole_xs_dropped": 0
+  },
+  "slovo": {
+   "clips": 20000,
+   "signs": 1000,
+   "signs_ge2": 1000,
+   "signs_eligible": 1000,
+   "clips_without_signer_id": 0,
+   "queries_per_trial": [
+    1000,
+    1000.0,
+    1000
+   ],
+   "gallery_per_query": [
+    807,
+    910.13596,
+    1000
+   ],
+   "min_positives_per_query": 1,
+   "whole_xs_queries": 20000,
+   "whole_xs_dropped": 0
+  },
+  "include": {
+   "clips": 4284,
+   "signs": 262,
+   "signs_ge2": 262,
+   "signs_eligible": 260,
+   "clips_without_signer_id": 27,
+   "queries_per_trial": [
+    260,
+    260.0,
+    260
+   ],
+   "gallery_per_query": [
+    178,
+    211.95,
+    260
+   ],
+   "min_positives_per_query": 1,
+   "whole_xs_queries": 4276,
+   "whole_xs_dropped": 8
+  },
+  "lsa64": {
+   "clips": 3200,
+   "signs": 64,
+   "signs_ge2": 64,
+   "signs_eligible": 64,
+   "clips_without_signer_id": 0,
+   "queries_per_trial": [
+    64,
+    64.0,
+    64
+   ],
+   "gallery_per_query": [
+    48,
+    57.99484375,
+    64
+   ],
+   "min_positives_per_query": 1,
+   "whole_xs_queries": 3200,
+   "whole_xs_dropped": 0
+  },
+  "wlpsl": {
+   "clips": 248,
+   "signs": 31,
+   "signs_ge2": 31,
+   "signs_eligible": 31,
+   "clips_without_signer_id": 248,
+   "queries_per_trial": [
+    31,
+    31.0,
+    31
+   ],
+   "gallery_per_query": [
+    31,
+    31.0,
+    31
+   ],
+   "min_positives_per_query": 1,
+   "whole_xs_queries": 248,
+   "whole_xs_dropped": 0
+  },
+  "ssl": {
+   "clips": 4236,
+   "signs": 383,
+   "signs_ge2": 353,
+   "signs_eligible": 353,
+   "clips_without_signer_id": 4236,
+   "queries_per_trial": [
+    353,
+    353.0,
+    353
+   ],
+   "gallery_per_query": [
+    353,
+    353.0,
+    353
+   ],
+   "min_positives_per_query": 1,
+   "whole_xs_queries": 4206,
+   "whole_xs_dropped": 30
+  }
+ },
+ "3": {
+  "removed": 27,
+  "S-G_u0": {
+   "full": [
+    59.7423076923077,
+    60.18846153846153,
+    59.66923076923077
+   ],
+   "identified": [
+    59.72925225292225,
+    60.187480206646335,
+    59.69181015586455
+   ],
+   "queries": [
+    25725,
+    25725,
+    25725
+   ],
+   "dropped": [
+    144,
+    144,
+    144
+   ]
+  },
+  "H-G_u0_Linfonce_X": {
+   "full": [
+    70.23461538461538,
+    70.65,
+    71.2
+   ],
+   "identified": [
+    70.2583935480838,
+    70.79057688652979,
+    71.32311482289835
+   ],
+   "queries": [
+    25725,
+    25725,
+    25725
+   ],
+   "dropped": [
+    144,
+    144,
+    144
+   ]
+  },
+  "baseline_dtw-isa": {
+   "full": [
+    21.530769230769238
+   ],
+   "identified": [
+    21.563201317762896
+   ],
+   "queries": [
+    25725
+   ],
+   "dropped": [
+    144
+   ]
+  }
+ },
+ "2": {
+  "targets": [
+   "autsl",
+   "slovo",
+   "lsa64"
+  ],
+  "means": {
+   "reference": 56.293612094395286,
+   "angle DTW": 35.55024889380531,
+   "OpenHands SL-GCN": 32.40715671091445,
+   "SignCLIP method": 41.28894309242871,
+   "S-G InfoNCE separated": 63.91397701573255,
+   "best": 65.002578539823
+  },
+  "per_target": {
+   "reference": [
+    51.774336283185846,
+    36.419,
+    80.6875
+   ],
+   "angle DTW": [
+    21.06637168141593,
+    15.975,
+    69.609375
+   ],
+   "OpenHands SL-GCN": [
+    19.097345132743364,
+    13.796,
+    64.328125
+   ],
+   "SignCLIP method": [
+    27.0811209439528,
+    20.759666666666664,
+    76.02604166666667
+   ],
+   "S-G InfoNCE separated": [
+    58.5457227138643,
+    46.35766666666667,
+    86.83854166666667
+   ],
+   "best": [
+    59.95427728613569,
+    47.392,
+    87.66145833333333
+   ]
+  },
+  "reference - angle DTW": {
+   "diff": 20.743363200589968,
+   "ci": [
+    11.119791666666666,
+    30.690265486725664
+   ]
+  },
+  "best - reference": {
+   "diff": 8.708966445427727,
+   "ci": [
+    6.989583333333333,
+    10.927
+   ]
+  },
+  "4 targets: reference - angle DTW": {
+   "diff": 25.13410062228785,
+   "ci": [
+    15.706562499999999,
+    34.75089839506608
+   ]
+  },
+  "4 targets: best - reference": {
+   "diff": 9.262020054244028,
+   "ci": [
+    7.448331489675513,
+    10.948146814339225
+   ]
+  },
+  "4 targets means": {
+   "reference": 57.18758762208256,
+   "best": 66.4496076763266,
+   "angle DTW": 32.05348699979471
+  }
+ },
+ "4": {
+  "1+1-xs": {
+   "best": 74.61666666666666,
+   "reference": 65.81444444444445,
+   "diff": 8.802222222222225,
+   "ci": [
+    8.092194444444448,
+    9.43113888888889
+   ]
+  },
+  "whole-xs": {
+   "best": 91.20084543078036,
+   "reference": 86.55097613882863,
+   "diff": 4.649869291951727,
+   "ci": [
+    4.238277990989488,
+    4.87235107625564
+   ]
+  }
+ },
+ "5": {
+  "queries": 2285,
+  "gallery_words": 4765,
+  "distinct_query_words": 1363,
+  "hit@1": {
+   "S-G_u0": 17.345003646973012,
+   "S-G_u0_Linfonce": 18.453683442742523,
+   "S-G_u0_X": 18.161925601750546,
+   "H-G_u0_Linfonce_X": 19.037199124726477
+  },
+  "S-G_u0_Linfonce - S-G_u0": {
+   "diff": 1.1086797957695114,
+   "ci": [
+    0.437636761487965,
+    1.8088986141502552
+   ]
+  },
+  "S-G_u0_X - S-G_u0": {
+   "diff": 0.8169219547775346,
+   "ci": [
+    0.058351568198395334,
+    1.6046681254558717
+   ]
+  },
+  "H-G_u0_Linfonce_X - S-G_u0": {
+   "diff": 1.6921954777534647,
+   "ci": [
+    0.8023340627279358,
+    2.611232676878191
+   ]
+  }
+ },
+ "6": {
+  "max_abs_dev_from_saved": 0.01416430594901641,
+  "S-G_u0 - baseline_dtw-isa": {
+   "diff": 22.974756726570927,
+   "ci_seeds_targets": [
+    16.142480169971673,
+    30.409606132652243
+   ],
+   "ci_seeds_targets_trials": [
+    16.015659464764386,
+    30.44270107380487
+   ]
+  },
+  "S-G_u0_Linfonce_X - S-G_u0": {
+   "diff": 7.782918042717338,
+   "ci_seeds_targets": [
+    6.485238716537855,
+    9.139164479132585
+   ],
+   "ci_seeds_targets_trials": [
+    6.426423646342718,
+    9.246590501626143
+   ]
+  },
+  "H-G_u0_Linfonce_X - S-G_u0": {
+   "diff": 8.948057402594602,
+   "ci_seeds_targets": [
+    7.54725235394385,
+    10.36534451950316
+   ],
+   "ci_seeds_targets_trials": [
+    7.4334667149188896,
+    10.41622811359387
+   ]
+  }
+ }
+}

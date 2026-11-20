@@ -1,0 +1,46 @@
+{
+ "H-F_u0_Lproxynca_s0": {
+  "best_epoch": 22,
+  "train_hit@1": 31.357192425894713,
+  "train_radius_median": 5.618147850036621,
+  "train_proxy_acc": 72.3214340209961,
+  "proxy_radius_median": 3.5387768745422363,
+  "val_hit@1": 35.568711180124225,
+  "val_radius_median": 5.556181907653809,
+  "val_proxy_acc": 61.38392639160156
+ },
+ "H-G_u0_Lproxynca_s0": {
+  "best_epoch": 28,
+  "train_hit@1": 51.40279567760484,
+  "train_radius_median": 8.421690940856934,
+  "train_proxy_acc": 84.8408432006836,
+  "proxy_radius_median": 3.7944934368133545,
+  "val_hit@1": 52.64945652173913,
+  "val_radius_median": 8.421690940856934,
+  "val_proxy_acc": 69.6331558227539
+ },
+ "H-P_u0_Lproxynca_s0": {
+  "best_epoch": 25,
+  "train_hit@1": 53.236839496381485,
+  "train_radius_median": 5.610601425170898,
+  "train_proxy_acc": 86.12190246582031,
+  "proxy_radius_median": 3.281406879425049,
+  "val_hit@1": 56.618788819875775,
+  "val_radius_median": 5.600242614746094,
+  "val_proxy_acc": 69.07997131347656
+ },
+ "S-F_u0_Lproxynca_s0": {
+  "best_epoch": 35,
+  "train_hit@1": 59.789828492118566,
+  "train_proxy_acc": 97.95225524902344,
+  "val_hit@1": 61.70419254658385,
+  "val_proxy_acc": 73.60248565673828
+ },
+ "H-F_u0_s0": {
+  "best_epoch": 35,
+  "train_hit@1": 63.904034896401306,
+  "train_radius_median": 3.163997173309326,
+  "val_hit@1": 61.73330745341615,
+  "val_radius_median": 3.1686511039733887
+ }
+}

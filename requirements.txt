@@ -1,0 +1,11 @@
+# Training, evaluation, baselines and analysis. Versions used in the study (Python 3.12.4, CUDA 11.8).
+torch==2.5.1
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+statsmodels==0.14.2
+numba==0.66.0         # DTW baselines
+omegaconf==2.3.0      # OpenHands baselines
+pytest==8.4.2
+# optional: geoopt==0.5.1 and dtaidistance==2.3.13 (tests that cross-check our geometry and DTW against them),
+# decord==0.6.0 (timing.py, video decoding). SignCLIP has its own environment (signclip/README.md).
