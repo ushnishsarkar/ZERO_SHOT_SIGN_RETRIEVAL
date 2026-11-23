@@ -38,7 +38,7 @@ class Encoder(nn.Module):
     def __init__(self, d=256, layers=4, heads=8, dropout=0.1, part_sep=False):
         super().__init__()
         # part_sep (plan deviation D6): tokens attend only to tokens of the same part,
-        # so each part vector depends on that articulator alone
+        # so each part vector depends on that articulator alone; part_sep="hands" (D24) blocks only body-hand attention
         self.part_sep = part_sep
         self.slices = list(PARTS.values())
         self.embed = nn.ModuleList(
@@ -64,6 +64,9 @@ class Encoder(nn.Module):
             keep = (masks | ~masks.any(1, keepdim=True)).flatten(1, 2)  # no part fully masked
             part = torch.arange(T * P, device=x.device) % P
             block = part[:, None] != part[None, :]                     # True = may not attend
+            if self.part_sep == "hands":                               # D24: left and right hand may attend
+                hand = part >= 1                                       # to each other (PARTS: body, left, right)
+                block = block & ~(hand[:, None] & hand[None, :])
             h = self.norm(self.transformer(tokens, mask=block, src_key_padding_mask=~keep))
         else:
             keep = masks.flatten(1, 2)

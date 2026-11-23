@@ -47,6 +47,7 @@ def parse():
     ap.add_argument("--init_c", type=float, default=1.0)
     ap.add_argument("--init_tau", type=float, default=0.1, help="initial temperature (tau is learned)")
     ap.add_argument("--part_sep", action="store_true", help="D6: no attention across body/hand parts")
+    ap.add_argument("--hand_link", action="store_true", help="D24: with --part_sep, the two hands may attend to each other")
     ap.add_argument("--clip_r", type=float, default=2.3, help="D16: tangent norm bound sqrt(c)|v| <= clip_r")
     ap.add_argument("--fix_c", action="store_true", help="D11: hyperbolic curvature fixed at --init_c (not learned)")
     ap.add_argument("--drop", default="none", choices=["none", "hands", "body"],
@@ -58,7 +59,11 @@ def parse():
     ap.add_argument("--out", default=None)
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--smoke", action="store_true", help="tiny run for testing")
-    return ap.parse_args()
+    a = ap.parse_args()
+    if a.hand_link:
+        assert a.part_sep, "--hand_link needs --part_sep"
+        a.part_sep = "hands"  # stored in config.json, so every loader builds the same mask
+    return a
 
 
 def param_groups(model, wd, lr, proxy_lr_mult):
@@ -100,7 +105,7 @@ def main():
     tag = (f"{a.arm}_u{a.unif:g}" + (f"_m{a.margin:g}" if a.margin else "")
            + (f"_L{a.loss}" if a.loss != "supcon" else "") + (f"_D{a.dim}" if a.dim != 128 else "")
            + (f"_T{a.init_tau:g}" if a.init_tau != 0.1 else "") + (f"_F{a.frames}" if a.frames != 64 else "")
-           + ("_X" if a.part_sep else "") + (f"_C{a.init_c:g}" if a.fix_c else "")
+           + ("_XH" if a.part_sep == "hands" else "_X" if a.part_sep else "") + (f"_C{a.init_c:g}" if a.fix_c else "")
            + (f"_R{a.clip_r:g}" if a.clip_r != 2.3 else "") + (f"_K{a.K}" if a.K != 4 else "") + (f"_NO{a.drop}" if a.drop != "none" else "")
            + (f"_SRC{a.source}" if a.source != "asl" else "") + f"_s{a.seed}")
     tag += "_smoke" if a.smoke else ""

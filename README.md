@@ -141,10 +141,12 @@ attention). Other options: `--loss {supcon,infonce,proxynca,ce}`, `--K` clips an
 | `_C1`, `_R4.6`, `_R1e+06` | curvature fixed at 1; norm bound 4.6 or none |
 | `_NObody`, `_NOhands` | retrained on one articulator |
 | `_SRCautsl` | trained on AUTSL |
+| `_XH` | hand-link mask: body–hand attention blocked, the two hands may attend to each other (`--part_sep --hand_link`) |
 | `_s0` | seed |
 
-Each configuration was trained with three seeds (eight for the 24 joint-encoder configurations of the main grid).
-`scripts/` holds the queues that produced all 504 runs; `data/checkpoints.csv` lists them with the SHA-256 of each
+Each configuration was trained with three seeds (eight for the 24 joint-encoder configurations of the main grid;
+one seed for the InfoNCE run at K = 2 and two exploratory settings). `scripts/` holds the queues that produced all
+510 runs; `data/checkpoints.csv` lists them with the SHA-256 of each
 selected checkpoint.
 
 ### 4. Evaluation
@@ -205,8 +207,9 @@ study are included. What a script needs besides this repository:
   `v3_facts.py` adds the AUTSL-trained run to its norm-bound table (the file was written before that run existed);
 - **the keypoint cache** (steps 1–2): `build_tables.py`, `fdmse_facts.py`, `effective_gallery.py`, `duplicates.py`;
 - **checkpoints or saved embeddings** (steps 3–4): `d16_analysis.py`, `revision_controls.py`, `fixed_vocab.py`,
-  `v4_facts.py`, `v41_facts.py`, `d22_lanza_slovo.py`, `d23_lanza_protocol.py`;
-- **CISLR** (step 5): `cislr_facts.py`, `cislr_errors.py`, `verify_cislr.py`.
+  `v4_facts.py`, `v41_facts.py`, `d22_lanza_slovo.py`, `d23_lanza_protocol.py`, `d24_mask.py` (result files only),
+  `d25_ssl_matched.py`;
+- **CISLR** (step 5): `cislr_facts.py`, `cislr_errors.py`, `verify_cislr.py`, `d26_cislr_sweep.py`.
 
 | Topic | Script → output |
 |---|---|
@@ -218,6 +221,9 @@ study are included. What a script needs besides this repository:
 | batch composition | `d18_analysis.py` → `d18.json` |
 | training source (ASL-Citizen versus AUTSL) | `d19_analysis.py` → `d19.json` |
 | protocol of Lanza | `d22_lanza_slovo.py`, `d23_lanza_protocol.py` → `d22.json`, `d23.json` |
+| hand-link attention mask | `d24_mask.py` → `d24.json` (runs: `scripts/run_d24.sh`) |
+| SSL one-shot versus four-shot on the same signs | `d25_ssl_matched.py` → `d25.json` |
+| CISLR with a growing dictionary | `d26_cislr_sweep.py` → `d26.json` |
 | query accounting, signer-controlled subsets, trials as a factor | `v4_facts.py`, `v41_facts.py` → `v4_facts.json`, `v41_facts.json` |
 | SignCLIP method | `signclip_d15.py` → `signclip_d15.json` |
 | fixed vocabulary, effective vocabulary, duplicates | `fixed_vocab.py`, `effective_gallery.py`, `duplicates.py` |
@@ -228,7 +234,7 @@ study are included. What a script needs besides this repository:
 python analysis/headline_ci.py
 ```
 
-Script names and comments refer to the study's analysis plan by item (D3–D23); the plan itself is not part of this
+Script names and comments refer to the study's analysis plan by item (D3–D26); the plan itself is not part of this
 repository.
 
 ### Checkpoints
@@ -240,7 +246,7 @@ into parts). Download them with
 ```bash
 python scripts/download_checkpoints.py --runs S-G_u0_s0 S-G_u0_s1 S-G_u0_s2     # named runs
 python scripts/download_checkpoints.py --match "^H-G_u0_Linfonce_X_s"           # a regular expression
-python scripts/download_checkpoints.py --all                                    # all 504 runs, about 15 GB
+python scripts/download_checkpoints.py --all                                    # all 510 runs, about 15 GB
 ```
 
 Each file is saved as `runs/<run>/best.pt`, where `evaluate.py` and the analysis scripts look for it, and checked

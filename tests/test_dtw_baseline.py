@@ -4,10 +4,14 @@ import pytest
 import torch
 from dtaidistance import dtw_ndim
 
-from data import Bank
+import os
+
+from data import CACHE, Bank
 from dtw_baseline import KINDS, Sequences, pair_distances
 
-pytestmark = pytest.mark.skipif(not torch.cuda.is_available(), reason="needs CUDA")
+pytestmark = [pytest.mark.skipif(not torch.cuda.is_available(), reason="needs CUDA"),
+              pytest.mark.skipif(not os.path.exists(os.path.join(CACHE, "lsa64_xy.npy")),
+                                 reason="needs the keypoint cache (prep.py)")]
 
 
 def naive_dtw(a, b):
