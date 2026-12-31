@@ -48,6 +48,8 @@ def parse():
     ap.add_argument("--init_tau", type=float, default=0.1, help="initial temperature (tau is learned)")
     ap.add_argument("--part_sep", action="store_true", help="D6: no attention across body/hand parts")
     ap.add_argument("--hand_link", action="store_true", help="D24: with --part_sep, the two hands may attend to each other")
+    ap.add_argument("--late_joint_last", action="store_true",
+                    help="D44: with --part_sep, the last Transformer layer attends across parts over observed tokens (W W W J)")
     ap.add_argument("--clip_r", type=float, default=2.3, help="D16: tangent norm bound sqrt(c)|v| <= clip_r")
     ap.add_argument("--fix_c", action="store_true", help="D11: hyperbolic curvature fixed at --init_c (not learned)")
     ap.add_argument("--drop", default="none", choices=["none", "hands", "body"],
@@ -63,6 +65,8 @@ def parse():
     if a.hand_link:
         assert a.part_sep, "--hand_link needs --part_sep"
         a.part_sep = "hands"  # stored in config.json, so every loader builds the same mask
+    if a.late_joint_last:
+        assert a.part_sep is True, "--late_joint_last needs --part_sep (and not --hand_link)"
     return a
 
 
@@ -105,7 +109,8 @@ def main():
     tag = (f"{a.arm}_u{a.unif:g}" + (f"_m{a.margin:g}" if a.margin else "")
            + (f"_L{a.loss}" if a.loss != "supcon" else "") + (f"_D{a.dim}" if a.dim != 128 else "")
            + (f"_T{a.init_tau:g}" if a.init_tau != 0.1 else "") + (f"_F{a.frames}" if a.frames != 64 else "")
-           + ("_XH" if a.part_sep == "hands" else "_X" if a.part_sep else "") + (f"_C{a.init_c:g}" if a.fix_c else "")
+           + ("_XH" if a.part_sep == "hands" else "_X" if a.part_sep else "") + ("_LF4" if a.late_joint_last else "")
+           + (f"_C{a.init_c:g}" if a.fix_c else "")
            + (f"_R{a.clip_r:g}" if a.clip_r != 2.3 else "") + (f"_K{a.K}" if a.K != 4 else "") + (f"_NO{a.drop}" if a.drop != "none" else "")
            + (f"_SRC{a.source}" if a.source != "asl" else "") + f"_s{a.seed}")
     tag += "_smoke" if a.smoke else ""
@@ -134,7 +139,8 @@ def main():
     dataset = ClipDataset(src, train_idx, train=True, seed=a.seed)
     sampler = PKSampler(labels, signers, a.P, a.K, a.steps, seed=a.seed)
     model = RetrievalModel(a.arm, alpha=a.alpha, part_sep=a.part_sep, init_c=a.init_c, margin=a.margin,
-                           loss=a.loss, n_classes=len(lab_codes), dim=a.dim, init_tau=a.init_tau, clip_r=a.clip_r).to(device)
+                           loss=a.loss, n_classes=len(lab_codes), dim=a.dim, init_tau=a.init_tau, clip_r=a.clip_r,
+                           late_joint_last=a.late_joint_last).to(device)
     if a.fix_c:
         assert hasattr(model.head, "c_raw") and model.aux is None, "--fix_c needs a hyperbolic arm without aux head"
         model.head.c_raw.requires_grad_(False)

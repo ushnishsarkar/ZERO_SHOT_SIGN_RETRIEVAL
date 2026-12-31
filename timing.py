@@ -36,6 +36,7 @@ def load(run):
     ck = torch.load(os.path.join(run, "best.pt"), map_location="cpu", weights_only=False)
     cfg = ck["config"]
     model = RetrievalModel(cfg["arm"], alpha=cfg.get("alpha", 0.7), part_sep=cfg.get("part_sep", False),
+                           late_joint_last=cfg.get("late_joint_last", False),
                            init_c=cfg["init_c"], margin=cfg.get("margin", 0.0), loss=cfg.get("loss", "supcon"),
                            n_classes=0, dim=cfg.get("dim", 128))
     sd = {k: v for k, v in ck["model"].items() if not k.startswith(("head.proxies", "head.classifier"))}

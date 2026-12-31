@@ -296,6 +296,28 @@ def test_part_sep_isolates_parts():
             assert body_moved > 1e-3
 
 
+def test_late_joint_last_schedule():
+    """D44: layers 1-3 within-part and layer 4 joint. A forced W W W W schedule equals part_sep; with the joint last
+    layer the hands reach the body vector; the parameters are those of the part_sep encoder."""
+    from model import Encoder
+    torch.manual_seed(0)
+    x = torch.randn(2, 64, 55, 7)
+    masks = torch.ones(2, 64, 3, dtype=torch.bool)
+    masks[1, :, 1] = False
+    x2 = x.clone()
+    x2[:, :, 0:42] += torch.randn(2, 64, 42, 7)
+    sep, late = Encoder(part_sep=True).eval(), Encoder(part_sep=True, late_joint_last=True).eval()
+    late.load_state_dict(sep.state_dict())
+    with torch.no_grad():
+        a, b = late(x, masks), late(x2, masks)
+        assert late.executed == "layers:WWWJ"
+        assert torch.isfinite(a).all() and (a[:, 0] - b[:, 0]).abs().max().item() > 1e-3
+        late.schedule = "WWWW"
+        assert (late(x, masks) - sep(x, masks)).abs().max().item() < 1e-5
+    with pytest.raises(AssertionError):
+        Encoder(part_sep=False, late_joint_last=True)
+
+
 def test_ce_loss_shapes_and_grad():
     """D9: the plain classifier loss runs for global and part heads and trains the classifier."""
     torch.manual_seed(0)

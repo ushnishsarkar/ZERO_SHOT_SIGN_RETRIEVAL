@@ -142,11 +142,12 @@ attention). Other options: `--loss {supcon,infonce,proxynca,ce}`, `--K` clips an
 | `_NObody`, `_NOhands` | retrained on one articulator |
 | `_SRCautsl` | trained on AUTSL |
 | `_XH` | hand-link mask: body–hand attention blocked, the two hands may attend to each other (`--part_sep --hand_link`) |
+| `_X_LF4` | attention separated by articulator in layers 1–3, joint in the last layer (`--part_sep --late_joint_last`) |
 | `_s0` | seed |
 
 Each configuration was trained with three seeds (eight for the 24 joint-encoder configurations of the main grid;
 one seed for the InfoNCE run at K = 2 and two exploratory settings). `scripts/` holds the queues that produced all
-510 runs; `data/checkpoints.csv` lists them with the SHA-256 of each
+513 runs; `data/checkpoints.csv` lists them with the SHA-256 of each
 selected checkpoint.
 
 ### 4. Evaluation
@@ -234,7 +235,7 @@ study are included. What a script needs besides this repository:
 python analysis/headline_ci.py
 ```
 
-Script names and comments refer to the study's analysis plan by item (D3–D26); the plan itself is not part of this
+Script names and comments refer to the study's analysis plan by item (D3–D26, D44); the plan itself is not part of this
 repository.
 
 ### Checkpoints
@@ -246,7 +247,7 @@ into parts). Download them with
 ```bash
 python scripts/download_checkpoints.py --runs S-G_u0_s0 S-G_u0_s1 S-G_u0_s2     # named runs
 python scripts/download_checkpoints.py --match "^H-G_u0_Linfonce_X_s"           # a regular expression
-python scripts/download_checkpoints.py --all                                    # all 510 runs, about 15 GB
+python scripts/download_checkpoints.py --all                                    # all 513 runs, about 15 GB
 ```
 
 Each file is saved as `runs/<run>/best.pt`, where `evaluate.py` and the analysis scripts look for it, and checked

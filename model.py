@@ -35,11 +35,16 @@ ARMS["G-R"] = ("sphere", "global")  # + auxiliary hyperbolic Frechet head
 
 
 class Encoder(nn.Module):
-    def __init__(self, d=256, layers=4, heads=8, dropout=0.1, part_sep=False):
+    def __init__(self, d=256, layers=4, heads=8, dropout=0.1, part_sep=False, late_joint_last=False):
         super().__init__()
         # part_sep (plan deviation D6): tokens attend only to tokens of the same part,
         # so each part vector depends on that articulator alone; part_sep="hands" (D24) blocks only body-hand attention
         self.part_sep = part_sep
+        # D44: late_joint_last (needs part_sep=True): layers 1..L-1 within-part (W), the last layer joint (J) over the
+        # observed tokens of the clip; same layers, parameters and final norm. schedule: tests only, forces a layer schedule
+        assert not late_joint_last or part_sep is True, "late_joint_last needs part_sep=True"
+        self.late_joint_last, self.schedule = bool(late_joint_last), None
+        self.executed = None  # attention schedule run by the last scheduled forward
         self.slices = list(PARTS.values())
         self.embed = nn.ModuleList(
             nn.Sequential(nn.Linear((s.stop - s.start) * N_CH, d), nn.GELU(), nn.Linear(d, d))
@@ -59,7 +64,10 @@ class Encoder(nn.Module):
         tokens = torch.stack([emb(x[:, :, s].flatten(2)) for emb, s in zip(self.embed, self.slices)], 2)
         tokens = tokens + self.part_emb + self.time_emb[:T, None]
         tokens = tokens.flatten(1, 2)                     # [B, T*P, d]
-        if self.part_sep:
+        if self.late_joint_last or self.schedule:      # D44
+            L = len(self.transformer.layers)
+            h = self.norm(self.scheduled(tokens, masks, self.schedule or "W" * (L - 1) + "J"))
+        elif self.part_sep:
             P = masks.shape[2]
             keep = (masks | ~masks.any(1, keepdim=True)).flatten(1, 2)  # no part fully masked
             part = torch.arange(T * P, device=x.device) % P
@@ -78,6 +86,33 @@ class Encoder(nn.Module):
         count = m.sum(1)
         pooled = (h * m).sum(1) / count.clamp_min(1)
         return torch.where(count > 0, pooled, self.absent.to(h.dtype))
+
+    def scheduled(self, tokens, masks, schedule):
+        """D44: run the stack's own layers one by one with a per-layer mask. tokens [B, T*P, d] (time-major, token
+        i = P*t + r), masks [B, T, P] = the original observation mask (unchanged). W: keys of the query's part that are
+        observed, or all of that part's keys if it is absent from the whole clip; J: the observed keys of the clip, or all
+        keys if the clip has none. Masks are converted exactly as nn.TransformerEncoder.forward converts them."""
+        B, T, P = masks.shape
+        assert len(schedule) == len(self.transformer.layers) and set(schedule) <= {"W", "J"}, schedule
+        assert self.transformer.norm is None                 # the encoder applies self.norm once, after the last layer
+        part = torch.arange(T * P, device=tokens.device) % P
+        block_w = part[:, None] != part[None, :]             # True = may not attend
+        keep_w = (masks | ~masks.any(1, keepdim=True)).flatten(1, 2)
+        raw = masks.flatten(1, 2)
+        keep_j = raw | ~raw.any(1, keepdim=True)           # from the raw mask: W's per-part fallback is never carried into J
+        conv = lambda mk, other, name: F._canonical_mask(mask=mk, mask_name=name, other_type=other, other_name="mask",
+                                                          target_type=tokens.dtype, check_other=False)
+        w_mask = conv(block_w, None, "mask")
+        w_pad = conv(~keep_w, F._none_or_dtype(w_mask), "src_key_padding_mask")
+        j_pad = conv(~keep_j, None, "src_key_padding_mask")
+        h = tokens
+        for layer, kind in zip(self.transformer.layers, schedule):
+            if kind == "W":
+                h = layer(h, src_mask=w_mask, is_causal=False, src_key_padding_mask=w_pad)
+            else:
+                h = layer(h, src_mask=None, is_causal=False, src_key_padding_mask=j_pad)
+        self.executed = "layers:" + schedule
+        return h
 
 
 class Head(nn.Module):
@@ -261,11 +296,11 @@ class Head(nn.Module):
 
 
 class RetrievalModel(nn.Module):
-    def __init__(self, arm, alpha=0.7, part_sep=False, **head_kw):
+    def __init__(self, arm, alpha=0.7, part_sep=False, late_joint_last=False, **head_kw):
         super().__init__()
         geometry, agg = ARMS[arm]
         self.arm, self.alpha = arm, alpha
-        self.encoder = Encoder(part_sep=part_sep)
+        self.encoder = Encoder(part_sep=part_sep, late_joint_last=late_joint_last)
         self.head = Head(geometry, agg, **head_kw)
         self.aux = Head("hyp", "frechet", **head_kw) if arm == "G-R" else None
 
