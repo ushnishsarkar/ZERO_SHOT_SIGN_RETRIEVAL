@@ -39,6 +39,7 @@ configurations are in `analysis/tables_compact.json` and `runs/`.
 | `signclip/` | retraining of SignCLIP's method on our keypoints (patch for its code, embedding, scoring) |
 | `third_party/openhands/` | OpenHands SL-GCN and ST-GCN code (Apache-2.0, unmodified) and weight conversion |
 | `analysis/` | scripts that compute every reported number, and their outputs (JSON) |
+| `slredu/` | evaluation on SL-ReDu Greek Sign Language: extraction, cache, fixed draws, scoring and results |
 | `scripts/` | the job queues used for the study, in the order they were run |
 | `tests/` | unit tests (geometry, losses, sampling, masks, DTW) |
 | `cache/trials/` | the 100 trial draws of every few-shot protocol, shared by all systems |
@@ -80,6 +81,7 @@ Videos and landmarks are not redistributed. Obtain each dataset from its source 
 | WLPSL | Pakistani | target | Kaggle release v5 (C-UDA 1.0, academic non-commercial) |
 | SSL400 | Sri Lankan | target | Kaggle release v6 (CC BY-NC-SA 4.0) |
 | CISLR v1.5-a | Indian | dictionary search | Hugging Face `Exploration-Lab/CISLR` (gated) |
+| SL-ReDu isolated GSL | Greek | held-out evaluation | https://sl-redu.e-ce.uth.gr/ (see `slredu/README.md`) |
 | FDMSE-ISL300 | Indian | held-out evaluation | from its authors on request, https://cs.rkmvu.ac.in/~isl/dataset.html |
 
 Unless the environment variables of `paths.py` say otherwise, data goes into folders inside the repository that git

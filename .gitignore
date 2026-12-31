@@ -9,6 +9,8 @@ data/landmarks/
 data/cislr/
 data/videos/
 data/fdmse300/
+data/slredu/
+slredu/new_results/
 external/
 FDMSE-ISL300/
 # training outputs other than the result files
