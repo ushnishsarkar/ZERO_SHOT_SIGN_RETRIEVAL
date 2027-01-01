@@ -115,6 +115,79 @@ class Encoder(nn.Module):
         return h
 
 
+# D40: MediaPipe graph over our 55 joints (left hand 0-20, right hand 21-41, body 42-54 = pose
+# 0 nose, 2/5 eyes, 7/8 ears, 9/10 mouth, 11/12 shoulders, 13/14 elbows, 15/16 wrists)
+_HAND = [(0, 1), (1, 2), (2, 3), (3, 4), (0, 5), (5, 6), (6, 7), (7, 8), (0, 9), (9, 10), (10, 11),
+         (11, 12), (0, 13), (13, 14), (14, 15), (15, 16), (0, 17), (17, 18), (18, 19), (19, 20)]
+GRAPH55 = ([(b, a) for a, b in _HAND] + [(21 + b, 21 + a) for a, b in _HAND]          # fingers -> wrist
+           + [(0, 53), (21, 54)]                                                       # hand root -> pose wrist
+           + [(53, 51), (51, 49), (54, 52), (52, 50)]                                  # arms -> shoulders
+           + [(49, 42), (50, 42)]                                                      # shoulders -> nose
+           + [(43, 42), (44, 42), (45, 43), (46, 44), (47, 42), (48, 42)])             # face -> nose
+
+
+class GCNEncoder(nn.Module):
+    """D40 same-data baseline: OpenHands ST-GCN (trained from scratch) on the H-G input
+    [B, T, 55, C]; node features are averaged over time and over each part's joints,
+    giving the same [B, P, d] part vectors as Encoder (masks unused, missing joints are 0)."""
+
+    def __init__(self, d=256):
+        super().__init__()
+        from omegaconf import OmegaConf
+        from third_party.openhands.st_gcn import STGCN
+        self.net = STGCN(in_channels=N_CH, graph_args=OmegaConf.create(
+            {"num_nodes": 55, "center": 42, "inward_edges": [list(e) for e in GRAPH55]}),
+            edge_importance_weighting=True, n_out_features=d)
+        self.slices = list(PARTS.values())
+        self.tokens, self.token_masks = None, None
+
+    def forward(self, x, masks):
+        net = self.net
+        N, T, V, C = x.shape
+        h = x.permute(0, 2, 3, 1).reshape(N, V * C, T)          # as STGCN.forward, without its final pool
+        h = net.data_bn(h).view(N, V, C, T).permute(0, 2, 3, 1).contiguous()   # [N, C, T, V]
+        for gcn, imp in zip(net.st_gcn_networks, net.edge_importance):
+            h, _ = gcn(h, net.A * imp)
+        h = h.mean(2)                                            # [N, d, V]
+        return torch.stack([h[:, :, s].mean(-1) for s in self.slices], 1)      # [N, P, d]
+
+
+class SLGCNEncoder(nn.Module):
+    """D42 matched baseline: OpenHands DecoupledGCN (SL-GCN, trained from scratch) on the H-G input
+    [B, T, 55, C], same 55-node graph as GCNEncoder. Native block sequence, decoupled adjacency,
+    residuals, attention and DropGraph (keep_prob 1.0 for l1-l6 and 0.9 for l7-l10, active only in
+    training, as in DecoupledGCN.forward). The l10 map [B, 256, T/4, 55] is averaged over time and
+    over each part's joints, giving the same [B, P, d] part vectors (masks unused, missing joints are 0)."""
+
+    KEEP_PROB = 0.9
+
+    def __init__(self, d=256):
+        super().__init__()
+        from omegaconf import OmegaConf
+        from third_party.openhands.decoupled_gcn import DecoupledGCN
+        self.net = DecoupledGCN(in_channels=N_CH, graph_args=OmegaConf.create(
+            {"num_nodes": 55, "inward_edges": [list(e) for e in GRAPH55]}), n_out_features=d)
+        self.slices = list(PARTS.values())
+        self.tokens, self.token_masks = None, None
+
+    def feature_map(self, x):
+        net = self.net
+        N, T, V, C = x.shape
+        h = x.permute(0, 2, 3, 1).reshape(N, V * C, T)          # as DecoupledGCN.forward, without its final pool
+        h = net.data_bn(h).view(N, V, C, T).permute(0, 2, 3, 1).contiguous()   # [N, C, T, V]
+        for i in range(1, 11):
+            h = getattr(net, f"l{i}")(h, 1.0 if i <= 6 else self.KEEP_PROB)
+        return h                                                 # [N, d, T/4, V]
+
+    def forward(self, x, masks):
+        h = self.feature_map(x).mean(2)                          # [N, d, V]
+        return torch.stack([h[:, :, s].mean(-1) for s in self.slices], 1)      # [N, P, d]
+
+
+# D40 input-feature ablation: channels of data.features [xy 0:2, offset 2:4, displacement 4:6, valid 6]
+FEAT_CH = {"none": [], "rel": [2, 3], "vel": [4, 5], "valid": [6]}
+
+
 class Head(nn.Module):
     """Maps part vectors to embeddings and defines the similarity used by
     both the loss (logits = similarity / tau) and retrieval ranking."""
@@ -296,17 +369,24 @@ class Head(nn.Module):
 
 
 class RetrievalModel(nn.Module):
-    def __init__(self, arm, alpha=0.7, part_sep=False, late_joint_last=False, **head_kw):
+    def __init__(self, arm, alpha=0.7, part_sep=False, late_joint_last=False, backbone="transformer", feat_drop="none",
+                 **head_kw):
         super().__init__()
         geometry, agg = ARMS[arm]
         self.arm, self.alpha = arm, alpha
-        self.encoder = Encoder(part_sep=part_sep, late_joint_last=late_joint_last)
+        self.feat_ch = FEAT_CH[feat_drop]                     # D40: zeroed in training and evaluation
+        assert backbone == "transformer" or (agg == "global" and not late_joint_last), "graph encoders: global head only"
+        self.encoder = (GCNEncoder() if backbone == "stgcn" else SLGCNEncoder() if backbone == "slgcn" else
+                        Encoder(part_sep=part_sep, late_joint_last=late_joint_last))
         self.head = Head(geometry, agg, **head_kw)
         self.aux = Head("hyp", "frechet", **head_kw) if arm == "G-R" else None
 
     def forward(self, x, masks):
         """Retrieval embeddings. The encoder runs under bf16 autocast, the
         heads in fp32. In training mode the auxiliary embedding is kept."""
+        if self.feat_ch:
+            x = x.clone()
+            x[..., self.feat_ch] = 0
         with torch.autocast("cuda", dtype=torch.bfloat16, enabled=x.is_cuda):
             parts = self.encoder(x, masks)
         emb = self.head(parts, self.encoder.tokens, self.encoder.token_masks)

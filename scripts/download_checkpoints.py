@@ -2,11 +2,12 @@
 
     python scripts/download_checkpoints.py --runs S-G_u0_s0 H-G_u0_Linfonce_X_s0     # named runs
     python scripts/download_checkpoints.py --match "^S-G_u0_s"                        # runs matching a regex
-    python scripts/download_checkpoints.py --all                                      # every run (about 15 GB)
+    python scripts/download_checkpoints.py --all                                      # every run (about 24 GB)
 
 Each checkpoint is written to runs/<run>/best.pt, where evaluate.py looks for it; the SignCLIP checkpoints go to
 runs/SignCLIP_noface_s<seed>/checkpoint_best.pt (reassembled from their parts). Every file is checked against the
-SHA-256 in data/checkpoints.csv; existing files that match are skipped. The release is tag checkpoints-v1 of the
+SHA-256 in data/checkpoints.csv; existing files that match are skipped. Checkpoints kept inside a .tar of the release
+are read from it with an HTTP range request (column offset of data/release_assets.csv). The release is tag checkpoints-v1 of the
 GitHub repository given by --repo (default: the `origin` remote of this clone).
 """
 import argparse
@@ -42,13 +43,26 @@ def sha256(path):
     return h.hexdigest()
 
 
-def fetch(url, dst, tries=4):
+def fetch(url, dst, offset=None, size=None, tries=4):
+    """Download url, or only the bytes [offset, offset + size) of it."""
     tmp = dst + ".download"
     for k in range(tries):
         try:
-            with urllib.request.urlopen(url, timeout=60) as r, open(tmp, "wb") as f:
-                for b in iter(lambda: r.read(1 << 20), b""):
+            head = {} if offset is None else {"Range": f"bytes={offset}-{offset + size - 1}"}
+            with urllib.request.urlopen(urllib.request.Request(url, headers=head), timeout=60) as r, open(tmp, "wb") as f:
+                skip = offset if offset and r.status != 206 else 0  # server without range support: read past the start
+                while skip:
+                    n = len(r.read(min(skip, 1 << 20)))
+                    if not n:
+                        raise OSError("file ended early")
+                    skip -= n
+                left = size if offset is not None else None
+                while left is None or left:
+                    b = r.read(1 << 20 if left is None else min(left, 1 << 20))
+                    if not b:
+                        break
                     f.write(b)
+                    left = None if left is None else left - len(b)
             os.replace(tmp, dst)
             return
         except OSError as e:
@@ -92,7 +106,8 @@ def main():
         with open(tmp, "wb") as out:
             for p in parts:
                 piece = dst + f".part{p['part']}"
-                fetch(f"{base.rstrip('/')}/{p['asset']}", piece)
+                fetch(f"{base.rstrip('/')}/{p['asset']}", piece,
+                      int(p["offset"]) if p["offset"] else None, int(p["bytes"]))
                 if sha256(piece) != p["sha256"]:
                     raise SystemExit(f"{p['asset']}: checksum mismatch")
                 with open(piece, "rb") as f:

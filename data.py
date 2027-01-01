@@ -83,9 +83,10 @@ def features(xy, valid):
 
 
 class ClipDataset(Dataset):
-    def __init__(self, bank, indices, train=False, seed=0):
+    def __init__(self, bank, indices, train=False, seed=0, temporal_aug=True, spatial_aug=True):
         self.bank, self.indices, self.train = bank, list(indices), train
         self.seed, self.epoch = seed, 0
+        self.temporal_aug, self.spatial_aug = temporal_aug, spatial_aug  # D40 augmentation ablation
 
     def __len__(self):
         return len(self.indices)
@@ -96,9 +97,9 @@ class ClipDataset(Dataset):
         i = self.indices[k]
         rng = np.random.default_rng((self.seed, self.epoch, step, k))
         xy, valid = self.bank.clip(i)
-        t = resample_indices(len(xy), self.train, rng)
+        t = resample_indices(len(xy), self.train and self.temporal_aug, rng)
         xy, valid = xy[t], valid[t]
-        if self.train:
+        if self.train and self.spatial_aug:
             xy, valid = augment(xy, valid, rng)
         feats, masks = features(xy, valid)
         return torch.from_numpy(feats), torch.from_numpy(masks), k

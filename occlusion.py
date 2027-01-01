@@ -46,7 +46,8 @@ def load_model(run):
     data.T_OUT = cfg.get("frames", 64)  # clip-length ablation runs store their length
     proxies = ck["model"].get("head.proxies")
     m = RetrievalModel(cfg["arm"], alpha=cfg.get("alpha", 0.7), part_sep=cfg.get("part_sep", False),
-                       late_joint_last=cfg.get("late_joint_last", False), init_c=cfg["init_c"],
+                       late_joint_last=cfg.get("late_joint_last", False),
+                       backbone=cfg.get("backbone", "transformer"), feat_drop=cfg.get("feat_drop", "none"), init_c=cfg["init_c"],
                        margin=cfg.get("margin", 0.0), loss=cfg.get("loss", "supcon"),
                        n_classes=(proxies.shape[0] if proxies is not None else ck["model"]["head.classifier.weight"].shape[0]
                                   if "head.classifier.weight" in ck["model"] else 0), dim=cfg.get("dim", 128), clip_r=cfg.get("clip_r", 2.3))

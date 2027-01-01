@@ -318,6 +318,23 @@ def test_late_joint_last_schedule():
         Encoder(part_sep=False, late_joint_last=True)
 
 
+def test_backbones_and_feature_drop():
+    """D40, D42: graph encoders give the part vectors of Encoder; a dropped feature group has no effect on the output."""
+    from model import GCNEncoder, RetrievalModel, SLGCNEncoder
+    torch.manual_seed(0)
+    x, masks = torch.randn(2, 64, 55, 7), torch.ones(2, 64, 3, dtype=torch.bool)
+    with torch.no_grad():
+        for enc in (GCNEncoder(), SLGCNEncoder()):
+            assert enc.eval()(x, masks).shape == (2, 3, 256)
+        for name, ch in (("rel", [2, 3]), ("vel", [4, 5]), ("valid", [6])):
+            m = RetrievalModel("H-G", part_sep=True, loss="infonce", feat_drop=name).eval()
+            y, z = x.clone(), x.clone()
+            y[..., ch] += 1.0
+            z[..., 0] += 1.0
+            e = [m(v, masks) for v in (x, y, z)]
+            assert torch.equal(e[0], e[1]) and not torch.equal(e[0], e[2]), name
+
+
 def test_ce_loss_shapes_and_grad():
     """D9: the plain classifier loss runs for global and part heads and trains the classifier."""
     torch.manual_seed(0)

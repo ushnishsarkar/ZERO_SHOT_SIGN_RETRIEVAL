@@ -34,6 +34,7 @@ def load_run(run):
     proxies = ck["model"].get("head.proxies")
     model = RetrievalModel(cfg["arm"], alpha=cfg.get("alpha", 0.7), part_sep=cfg.get("part_sep", False),
                            late_joint_last=cfg.get("late_joint_last", False),
+                           backbone=cfg.get("backbone", "transformer"), feat_drop=cfg.get("feat_drop", "none"),
                            init_c=cfg["init_c"], margin=cfg.get("margin", 0.0), loss=cfg.get("loss", "supcon"),
                            n_classes=(proxies.shape[0] if proxies is not None else ck["model"]["head.classifier.weight"].shape[0]
                                       if "head.classifier.weight" in ck["model"] else 0),

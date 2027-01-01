@@ -30,6 +30,7 @@ def load(run):
     c = ck["config"]
     D.T_OUT = c.get("frames", 64)
     m = RetrievalModel(c["arm"], part_sep=c.get("part_sep", False), late_joint_last=c.get("late_joint_last", False),
+                       backbone=c.get("backbone", "transformer"), feat_drop=c.get("feat_drop", "none"),
                        init_c=c["init_c"], loss=c.get("loss", "supcon"), dim=c.get("dim", 128), clip_r=c.get("clip_r", 2.3))
     m.load_state_dict(ck["model"])
     return m.eval()

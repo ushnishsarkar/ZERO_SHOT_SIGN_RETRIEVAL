@@ -145,11 +145,17 @@ attention). Other options: `--loss {supcon,infonce,proxynca,ce}`, `--K` clips an
 | `_SRCautsl` | trained on AUTSL |
 | `_XH` | hand-link mask: body–hand attention blocked, the two hands may attend to each other (`--part_sep --hand_link`) |
 | `_X_LF4` | attention separated by articulator in layers 1–3, joint in the last layer (`--part_sep --late_joint_last`) |
+| `_V226`, `_M15` | trained on 226 randomly drawn signs (`--n_signs`), on at most 15 clips per sign (`--max_per_sign`) |
+| `_BBstgcn`, `_BBslgcn` | ST-GCN or SL-GCN encoder trained from scratch on the same input (`--backbone`) |
+| `_FDrel`, `_FDvel`, `_FDvalid` | input features removed: offsets to the wrist or shoulders, displacement, validity flag (`--feat_drop`) |
+| `_NAtemporal`, `_NAspatial`, `_NAall` | training augmentation switched off (`--no_aug`) |
+| `_TRtrain+test` | trained on the ASL-Citizen train **and** test splits (`--train_splits`): `asl_test` in its results is not held out |
+| `_E80`, `_CONT_ES5` | 80 epochs from scratch; `_TRtrain+test` continued with early stopping (`--init_from`, `--es_patience`): validation never improved, so the selected checkpoint is that of `_TRtrain+test` |
 | `_s0` | seed |
 
 Each configuration was trained with three seeds (eight for the 24 joint-encoder configurations of the main grid;
-one seed for the InfoNCE run at K = 2 and two exploratory settings). `scripts/` holds the queues that produced all
-513 runs; `data/checkpoints.csv` lists them with the SHA-256 of each
+one seed for the InfoNCE runs at K = 2 and two exploratory settings). `scripts/` holds the queues that produced all
+1087 runs; `data/checkpoints.csv` lists them with the SHA-256 of each
 selected checkpoint.
 
 ### 4. Evaluation
@@ -207,7 +213,8 @@ study are included. What a script needs besides this repository:
 - **nothing:** `analysis.py`, `headline_ci.py`, `analysis_d6d8.py`, `sensitivity_review.py`, `sensitivity_sep.py`,
   `d18_analysis.py`, `d19_analysis.py`, `run_counts_v4.py`, `v3_facts.py`, `build_tables_d6d9.py`, `build_compact.py`,
   `signclip_d15.py`. Rerun from a fresh clone, all of them reproduce the included JSON files exactly, except that
-  `v3_facts.py` adds the AUTSL-trained run to its norm-bound table (the file was written before that run existed);
+  `run_counts_v4.py` and the norm-bound table of `v3_facts.py` also cover the runs added after the files were written, and
+  `build_compact.py` counts 11 instead of 10 LSA64 signers without the keypoint cache (one signer has two identities);
 - **the keypoint cache** (steps 1–2): `build_tables.py`, `fdmse_facts.py`, `effective_gallery.py`, `duplicates.py`;
 - **checkpoints or saved embeddings** (steps 3–4): `d16_analysis.py`, `revision_controls.py`, `fixed_vocab.py`,
   `v4_facts.py`, `v41_facts.py`, `d22_lanza_slovo.py`, `d23_lanza_protocol.py`, `d24_mask.py` (result files only),
@@ -237,19 +244,20 @@ study are included. What a script needs besides this repository:
 python analysis/headline_ci.py
 ```
 
-Script names and comments refer to the study's analysis plan by item (D3–D26, D44); the plan itself is not part of this
+Script names and comments refer to the study's analysis plan by item (D3–D44); the plan itself is not part of this
 repository.
 
 ### Checkpoints
 
-The selected checkpoint of every run is attached to the GitHub release **`checkpoints-v1`** of this repository (one
-file per run, about 14 MB each, 7.3 GB for all encoders; the three SignCLIP checkpoints are 2.6 GB each and split
-into parts). Download them with
+The selected checkpoint of every run is attached to the GitHub release **`checkpoints-v1`** of this repository (about
+14 MB per run; the three SignCLIP checkpoints are 2.6 GB each and split into parts). 513 runs have files of their
+own; the other 574 are in 18 uncompressed tar files listed in `data/release_bundles.csv`, from which the script
+reads only the runs asked for (each tar holds `<run>.pt` files and can also be unpacked by hand). Download them with
 
 ```bash
 python scripts/download_checkpoints.py --runs S-G_u0_s0 S-G_u0_s1 S-G_u0_s2     # named runs
 python scripts/download_checkpoints.py --match "^H-G_u0_Linfonce_X_s"           # a regular expression
-python scripts/download_checkpoints.py --all                                    # all 513 runs, about 15 GB
+python scripts/download_checkpoints.py --all                                    # all 1087 runs, about 24 GB
 ```
 
 Each file is saved as `runs/<run>/best.pt`, where `evaluate.py` and the analysis scripts look for it, and checked
